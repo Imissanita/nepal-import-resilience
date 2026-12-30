@@ -5,7 +5,7 @@ Inputs: only what is known at the end of this year.
 
 The split is by time: older years train the models, the second newest year picks
 the model and threshold, and the newest year is used once for the final scores.
-Product groups use 4-digit codes, because 8-digit codes change between HS versions.
+Product groups use 4-digit HS 2022 codes, because 8-digit codes change over time.
 
 Run:  python src/predict.py
 """
@@ -36,7 +36,9 @@ def build_table(lines):
     years = sorted(lines.fiscal_year.unique())
     value = (lines.pivot_table(index="hs4", columns="fiscal_year", values="value_000", aggfunc="sum")
              .reindex(columns=years).fillna(0.0))
-    by_country = lines.groupby(["fiscal_year", "hs4", "partner_code"]).value_000.sum()
+    # 2075/76 has product totals but no country detail
+    named = lines[lines.partner_code != "UNK"]
+    by_country = named.groupby(["fiscal_year", "hs4", "partner_code"]).value_000.sum()
     share = by_country / by_country.groupby(level=[0, 1]).transform("sum")
     india = share[share.index.get_level_values(2) == "IND"].droplevel(2)
     grouped = share.groupby(level=[0, 1])
@@ -48,6 +50,8 @@ def build_table(lines):
     rows = []
     for i in range(1, len(years)):
         year = years[i]
+        if year not in set(named.fiscal_year):
+            continue                   # cannot describe its suppliers
         keep = value.index[value[year] >= MIN_VALUE_000]
         t = pd.DataFrame({"hs4": keep, "year": year, "hs2": keep.str[:2],
                           "value_000": value.loc[keep, year].to_numpy(),

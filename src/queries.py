@@ -9,6 +9,11 @@ import pandas as pd
 from db import ROOT, connect
 
 
+# Partner codes in the source that do not name a real country:
+# not specified, many countries, other countries, European Union, not published
+NON_SPECIFIC = ("XNS", "XMC", "XOC", "EUN", "UNK")
+
+
 def query(conn, sql):
     with conn.cursor() as cur:
         cur.execute(sql)
@@ -31,11 +36,11 @@ def run_all(conn):
 def import_lines(conn):
     """Every import row, with its product group and names."""
     return query(conn, """
-        SELECT t.fiscal_year, t.hs8, pr.hs4, pr.hs2, c.name AS chapter, pr.description,
+        SELECT t.fiscal_year, t.hs8, t.hs4, t.hs2, c.name AS chapter, pr.description,
                t.partner_code, p.partner_name, t.value_000
         FROM trade t
         JOIN products pr ON pr.hs8 = t.hs8
-        JOIN chapters c ON c.hs2 = pr.hs2
+        JOIN chapters c ON c.hs2 = t.hs2
         JOIN partners p ON p.partner_code = t.partner_code
         WHERE t.flow = 'import' AND t.value_000 > 0""")
 

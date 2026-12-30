@@ -49,7 +49,7 @@ def conn():
 @pytest.fixture(scope="module")
 def big():
     df = clean(simulate_records(), WANTED)
-    return df[df.flow == "import"].assign(hs4=lambda d: d.hs8.str[:4], hs2=lambda d: d.hs8.str[:2])
+    return df[df.flow == "import"].assign(hs2=lambda d: d.hs8.str[:2])
 
 
 def test_year_formats():
@@ -77,6 +77,20 @@ def test_bad_rows_are_refused(change, message):
     raw.loc[0, change[0]] = change[1]
     with pytest.raises(ValueError, match=message):
         clean(raw, WANTED)
+
+
+def test_year_without_countries_keeps_its_total():
+    raw = small()
+    raw = raw[~((raw.fiscal_year == "2081/82") & (raw.level == "partner"))]
+    df = clean(raw, WANTED)
+    old = df[df.fiscal_year == "2081/82"]
+    assert old.partner_code.tolist() == ["UNK"] and old.value_000.sum() == 100
+
+
+def test_new_product_codes_are_used():
+    raw = small().assign(hs6_2022="852900")
+    assert set(clean(raw, WANTED).hs4) == {"8529"}
+    assert set(clean(raw.assign(hs6_2022=""), WANTED).hs4) == {"2710", "0101", "0902"}
 
 
 def test_sql_matches_hand_calculation(conn):
@@ -110,6 +124,11 @@ def test_disruption_by_hand():
     assert t.lost["A"] == 200 and t.covered["A"] == 25
 
 
+def test_unnamed_countries_cannot_help():
+    t = simulate(latest().replace({"partner_code": {"CHN": "XNS"}}), "IND", 1, 0, .25)
+    assert t.covered.sum() == 0 and summary(t)["products_with_no_other_supplier"] == 2
+
+
 def test_disruption_limits():
     assert simulate(latest(), "IND", 1, 0, 100).covered.sum() == 100    # never more than lost
     with pytest.raises(ValueError):
@@ -133,6 +152,13 @@ def test_features_do_not_see_the_future(big):
     after = build_table(changed)
     old = before.year < "2082/83"
     pd.testing.assert_frame_equal(before.loc[old, FEATURES], after.loc[after.year < "2082/83", FEATURES])
+
+
+def test_year_without_countries_is_not_a_starting_year(big):
+    gap = big.assign(partner_code=big.partner_code.where(big.fiscal_year != "2075/76", "UNK"))
+    table = build_table(gap)
+    assert "2075/76" not in set(table.year) and "2075/76" in set(table.next_year)
+    assert table[FEATURES].notna().all().all()
 
 
 def test_training_uses_time_order(big):

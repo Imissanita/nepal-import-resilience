@@ -6,7 +6,8 @@ For every 8-digit product in the latest year:
   available = value from other countries that still arrives
   covered   = the smaller of  lost  and  spare_capacity x available
 
-So only countries that ALREADY sell that product to Nepal can help.
+So only countries that ALREADY sell that product to Nepal can help. Records
+with no named country (such as 'Not specified') cannot help either.
 Run:  python src/disruption.py
 """
 import json
@@ -15,7 +16,7 @@ import numpy as np
 import pandas as pd
 
 from db import ROOT, connect
-from queries import import_lines
+from queries import NON_SPECIFIC, import_lines
 
 SHOCK = ("2071/72", "2072/73")     # the 2015 border disruption fell in 2072/73
 
@@ -32,14 +33,16 @@ def simulate(latest, country, blocked, transit_blocked, spare):
     if spare < 0:
         raise ValueError("spare must be 0 or more")
     is_target = latest.partner_code == country
+    named = ~is_target & ~latest.partner_code.isin(NON_SPECIFIC)
     if not is_target.any():
         raise ValueError(f"{country} is not a supplier in this year")
     d = latest.assign(target=latest.value_000.where(is_target, 0.0),
-                      other=latest.value_000.where(~is_target, 0.0), n_other=(~is_target).astype(int))
+                      other=latest.value_000.where(~is_target, 0.0),
+                      helpers=latest.value_000.where(named, 0.0), n_other=named.astype(int))
     t = d.groupby(["hs8", "hs4", "hs2", "chapter", "description"], as_index=False)[
-        ["value_000", "target", "other", "n_other"]].sum()
+        ["value_000", "target", "other", "helpers", "n_other"]].sum()
     t["lost"] = blocked * t.target + transit_blocked * t.other
-    t["covered"] = np.minimum(t.lost, spare * (1 - transit_blocked) * t.other)
+    t["covered"] = np.minimum(t.lost, spare * (1 - transit_blocked) * t.helpers)
     t["uncovered"] = t.lost - t.covered
     return t
 
@@ -61,7 +64,8 @@ def what_happened(lines, country="IND", years=SHOCK):
     before, after = years
     if not {before, after} <= set(lines.fiscal_year):
         return None
-    d = lines[lines.fiscal_year.isin(years)].assign(side=lambda x: np.where(x.partner_code == country, "c", "o"))
+    known = lines[~lines.partner_code.isin(NON_SPECIFIC)]
+    d = known[known.fiscal_year.isin(years)].assign(side=lambda x: np.where(x.partner_code == country, "c", "o"))
     p = d.pivot_table(index="hs4", columns=["side", "fiscal_year"], values="value_000", aggfunc="sum", fill_value=0.0)
     p = p.reindex(columns=pd.MultiIndex.from_product([["c", "o"], years]), fill_value=0.0)
     fall = p["c", before] - p["c", after]

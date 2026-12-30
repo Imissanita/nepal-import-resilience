@@ -5,6 +5,9 @@
   "level": ["level", "record_level", "table_level"],
   "hs8": ["hs8", "hs_code", "hscode", "hs", "hs8_code", "code"],
   "description": ["description", "hs_description", "commodity_description", "commodity", "desc"],
+  "hs6_2022": ["hs6_2022"],
+  "quantity": ["qty", "quantity"],
+  "unit": ["unit_std", "unit"],
   "partner_code": ["partner_iso3", "iso3", "partner_code", "partner_iso", "iso3_code"],
   "partner_name": ["partner_name", "partner", "partner_country", "country", "partner_raw"],
   "value": ["value_npr_000", "value_npr_thousand", "value_000_npr", "value_npr000", "value_npr", "value_000", "customs_value", "value"]

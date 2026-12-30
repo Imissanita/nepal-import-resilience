@@ -51,9 +51,20 @@ def clean(raw, wanted):
     col = match_columns(raw.columns, wanted)
     # The file holds commodity rows AND commodity x partner rows. Each set adds
     # up to the full total, so keeping both would count everything twice.
-    raw = raw[raw[col["level"]].astype(str).str.lower().str.contains("partner")]
-    if raw.empty:
+    # Use country rows. Where a year has none, use its commodity rows instead,
+    # so the year's total is right, and mark the country as unknown.
+    is_partner = raw[col["level"]].astype(str).str.lower().str.contains("partner")
+    if not is_partner.any():
         raise ValueError("No partner-level rows. Check the 'level' column.")
+    key = raw[col["fiscal_year"]].astype(str) + "|" + raw[col["flow"]].astype(str)
+    no_country = ~key.isin(set(key[is_partner]))
+    raw = raw[is_partner | no_country]
+    no_country = no_country.loc[raw.index]
+    if "quantity" in col:              # rows with no value and no quantity hold nothing
+        empty = raw[col["value"]].fillna("").eq("") & raw[col["quantity"]].fillna("").eq("")
+        if empty.any():
+            print(f"Left out {int(empty.sum())} row(s) with no value and no quantity")
+        raw, no_country = raw[~empty], no_country[~empty]
     df = pd.DataFrame(index=raw.index)
     years = {y: tidy_year(y) for y in raw[col["fiscal_year"]].unique()}
     df["fiscal_year"] = raw[col["fiscal_year"]].map(years)
@@ -68,6 +79,14 @@ def clean(raw, wanted):
         df["partner_code"] = code.where(code.notna() & (code != ""), name).astype(str)
     else:
         df["partner_code"] = name.replace({"India": "IND", "China": "CHN"})
+    df.loc[no_country, ["partner_code", "partner_name"]] = ["UNK", "Country not published"]
+    if "hs6_2022" in col:
+        new = raw[col["hs6_2022"]].fillna("").astype(str)
+        df["hs4"] = new.where(new.str.fullmatch(r"\d{6}"), df["hs8"]).str[:4]
+    else:
+        df["hs4"] = df["hs8"].str[:4]
+    df["quantity"] = pd.to_numeric(raw[col["quantity"]], errors="coerce") if "quantity" in col else float("nan")
+    df["unit"] = raw[col["unit"]].fillna("").astype(str) if "unit" in col else ""
     df["description"] = (raw[col["description"]].fillna("").astype(str).str.strip().str[:500]
                          if "description" in col else df["hs8"])
     df["value_000"] = pd.to_numeric(raw[col["value"]], errors="coerce")
@@ -93,18 +112,21 @@ def clean(raw, wanted):
 def insert(cur, table, df):
     marks = ", ".join(["%s"] * df.shape[1])
     sql = f"INSERT INTO {table} ({', '.join(df.columns)}) VALUES ({marks})"
-    rows = df.astype(object).values.tolist()
+    df = df.astype(object)
+    rows = df.where(df.notna(), None).values.tolist()
     for i in range(0, len(rows), 10_000):
         cur.executemany(sql, rows[i:i + 10_000])
 
 
 def load(df, conn):
     keys = ["fiscal_year", "flow", "hs8", "partner_code"]
-    trade = df.groupby(keys, as_index=False).agg(value_000=("value_000", "sum"), flagged=("flagged", "max"))
+    trade = df.groupby(keys, as_index=False).agg(
+        hs4=("hs4", "first"), quantity=("quantity", "sum"), unit=("unit", "first"), units=("unit", "nunique"),
+        value_000=("value_000", "sum"), flagged=("flagged", "max"))
+    trade.insert(5, "hs2", trade["hs4"].str[:2])
+    trade.loc[trade.pop("units") > 1, ["quantity", "unit"]] = None
     newest = df.sort_values("fiscal_year")
     products = newest.drop_duplicates("hs8", keep="last")[["hs8", "description"]].copy()
-    products.insert(1, "hs4", products["hs8"].str[:4])
-    products.insert(2, "hs2", products["hs8"].str[:2])
     partners = newest.drop_duplicates("partner_code", keep="last")[["partner_code", "partner_name"]]
     schema = re.sub(r"--.*", "", (ROOT / "sql" / "01_schema.sql").read_text(encoding="utf-8"))
     with conn.cursor() as cur:
@@ -122,7 +144,7 @@ def load(df, conn):
 
 
 if __name__ == "__main__":
-    raw_data = pd.read_csv(find_file(), dtype=str, encoding="utf-8-sig")
+    raw_data = pd.read_csv(find_file(), dtype=str, encoding="utf-8-sig", keep_default_na=False)
     wanted_cols = json.loads((ROOT / "config" / "columns.json").read_text(encoding="utf-8"))
     print("Columns used:", match_columns(raw_data.columns, wanted_cols))
     tidy = clean(raw_data, wanted_cols)
@@ -131,5 +153,8 @@ if __name__ == "__main__":
     connection.close()
     print(f"Loaded {n:,} rows, {tidy.fiscal_year.min()} to {tidy.fiscal_year.max()}")
     imports = tidy[tidy.flow == "import"].groupby("fiscal_year").value_000.sum() / 1e6
+    gaps = sorted(tidy[tidy.partner_code == "UNK"].fiscal_year.unique())
+    if gaps:
+        print("No country detail in the source for:", ", ".join(gaps))
     print("\nImports in billion rupees. Compare these with the official Department of Customs totals:")
     print(imports.round(2).to_string())

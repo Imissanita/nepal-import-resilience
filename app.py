@@ -106,6 +106,9 @@ with tabs[2]:
                  f"Rs {history['fall_bn']:.1f} bn in total. Increases from other countries matched "
                  f"**{history['replaced_pct']:.0f}%** of that.")
         st.caption("Other things changed that year too, including the 2015 earthquake, so this shows what happened, not why.")
+        st.write("**Main fuels from India.** Values fell more than quantities, which means prices fell too:")
+        fuel = read("shock_fuel")
+        st.dataframe(fuel, hide_index=True)
 
 with tabs[3]:
     metrics = json.loads((OUT / "metrics.json").read_text())

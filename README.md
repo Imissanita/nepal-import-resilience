@@ -48,7 +48,38 @@ help, and only up to the assumed spare capacity.
 increases from other countries.
 
 ## Results
-Not filled in yet. Run the project on the real data and add your own numbers here.
+From running the project on the real data. Values are nominal, in billion rupees (bn).
+
+**Dependence, 2082/83**
+- Imports were Rs 2,096 bn. India supplied 57.7% and China 20.3%.
+- India's share was 64.6% in 2071/72, and China's was 12.6%, so China has grown.
+- 560 of 1,156 product groups get at least 80% of their imports from one country. They
+  make up 48.1% of import value.
+
+**If India stopped supplying for a year** (other suppliers can sell 25% more)
+- Imports worth Rs 1,211 bn would be affected. Current suppliers could cover 7.0% of it.
+- Even if they could sell twice as much, they could cover only 17.4%.
+- 736 products, worth Rs 416 bn, had no other named supplier country. Diesel, petrol and
+  LPG are the largest.
+- For China, the figures are Rs 425 bn affected and 23.1% covered.
+
+**What happened in 2072/73**
+- Imports from India fell in 469 of 1,139 product groups. Increases from other countries
+  matched 19% of the lost value.
+- Diesel from India fell 40.0% in value but 11.3% in quantity, so a large part of the
+  fall in value was price. For LPG the falls were 37.8% and 17.2%.
+
+**Predicting sharp falls** (test year 2082/83, 82 of 923 groups fell)
+
+| Model | Precision | Recall | F1 | PR-AUC |
+|---|---|---|---|---|
+| Logistic regression | 0.278 | 0.366 | 0.316 | 0.285 |
+| Gradient boosting (chosen on the check year) | 0.164 | 0.793 | 0.271 | 0.264 |
+| Guessing | | | | 0.089 |
+| Simple rule | | | | 0.097 |
+
+Both models beat the baselines, but about 5 of every 6 gradient boosting alerts were
+false. It can help choose what to look at first. It is not reliable enough to act on alone.
 
 ## Assumptions
 These are in `config/assumptions.json`. They were chosen for this project and are not in the data.
@@ -63,8 +94,10 @@ These are in `config/assumptions.json`. They were chosen for this project and ar
 - Values are in rupees and not adjusted for inflation or exchange rates. A change can come
   from price, not quantity.
 - Customs records miss informal trade across the open border.
-- Product codes change between HS versions, so trends use 4-digit groups. Some apparent
-  falls may still be code changes.
+- The source has no country detail for 2075/76. That year is used for totals only.
+- Product codes change between HS versions. Trends use 4-digit groups of the dataset's
+  HS 2022 codes, but some apparent falls may still come from code changes.
+- "Not specified" and similar partners stay in the totals but never count as backup suppliers.
 - The prediction has only about ten years to learn from and one test year.
 - Coverage ignores price, quality, transport time and contracts.
 - Rows marked suspect by the source are kept. `quality_flags` shows how much value they hold.

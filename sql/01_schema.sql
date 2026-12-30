@@ -15,26 +15,30 @@ CREATE TABLE partners (
     partner_name  VARCHAR(100) NOT NULL
 );
 
--- hs8 = product code. Its first 4 digits are the product group (hs4)
--- and its first 2 digits are the chapter (hs2).
+-- hs8 = the 8-digit product code used by Nepal customs.
 CREATE TABLE products (
     hs8          CHAR(8) PRIMARY KEY,
-    hs4          CHAR(4) NOT NULL,
-    hs2          CHAR(2) NOT NULL,
-    description  VARCHAR(500) NOT NULL,
-    INDEX idx_hs4 (hs4),
-    FOREIGN KEY (hs2) REFERENCES chapters (hs2)
+    description  VARCHAR(500) NOT NULL
 );
 
 -- One row per year, flow, product and country.
+-- hs4 (product group) and hs2 (chapter) come from the HS 2022 version of the
+-- code, so the same goods stay in the same group when customs codes change.
+-- partner_code UNK = the source published no country detail (all of 2075/76).
 CREATE TABLE trade (
     fiscal_year   CHAR(7) NOT NULL,           -- Bikram Sambat, e.g. 2082/83
     flow          VARCHAR(6) NOT NULL,        -- import or export
     hs8           CHAR(8) NOT NULL,
     partner_code  VARCHAR(60) NOT NULL,
+    hs4           CHAR(4) NOT NULL,
+    hs2           CHAR(2) NOT NULL,
+    quantity      DOUBLE NULL,                -- empty when units are mixed
+    unit          VARCHAR(10) NULL,
     value_000     DOUBLE NOT NULL,            -- thousand Nepali rupees
     flagged       TINYINT NOT NULL,           -- 1 = the source marks it as suspect
     PRIMARY KEY (flow, fiscal_year, hs8, partner_code),
+    INDEX idx_group (hs4),
+    FOREIGN KEY (hs2) REFERENCES chapters (hs2),
     FOREIGN KEY (hs8) REFERENCES products (hs8),
     FOREIGN KEY (partner_code) REFERENCES partners (partner_code)
 );
