@@ -1,0 +1,8 @@
+.env
+data/*.csv
+data/*.gz
+output/
+__pycache__/
+.pytest_cache/
+venv/
+.venv/

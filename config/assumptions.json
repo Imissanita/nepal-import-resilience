@@ -1,0 +1,10 @@
+{
+  "note": "ASSUMPTIONS chosen for this project. They are not from the customs data. Change them here or in the dashboard.",
+  "spare_capacity": 0.25,
+  "scenarios": [
+    {"name": "India stops supplying", "country": "IND", "blocked": 1.0, "transit_blocked": 0.0},
+    {"name": "India border closes, and half of other goods are also stuck", "country": "IND", "blocked": 1.0, "transit_blocked": 0.5},
+    {"name": "India supplies half as much", "country": "IND", "blocked": 0.5, "transit_blocked": 0.0},
+    {"name": "China stops supplying", "country": "CHN", "blocked": 1.0, "transit_blocked": 0.0}
+  ]
+}

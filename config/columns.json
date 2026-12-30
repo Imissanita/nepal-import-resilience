@@ -1,0 +1,11 @@
+{
+  "note": "Names the loader looks for in the CSV header, in order. If a column is not found, add its real name to the front of the list.",
+  "fiscal_year": ["fiscal_year", "fy", "fiscal_year_bs", "fy_bs", "year"],
+  "flow": ["flow", "trade_flow", "direction"],
+  "level": ["level", "record_level", "table_level"],
+  "hs8": ["hs8", "hs_code", "hscode", "hs", "hs8_code", "code"],
+  "description": ["description", "hs_description", "commodity_description", "commodity", "desc"],
+  "partner_code": ["partner_iso3", "iso3", "partner_code", "partner_iso", "iso3_code"],
+  "partner_name": ["partner_name", "partner", "partner_country", "country", "partner_raw"],
+  "value": ["value_npr_000", "value_npr_thousand", "value_000_npr", "value_npr000", "value_npr", "value_000", "customs_value", "value"]
+}
