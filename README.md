@@ -44,6 +44,8 @@ The results are saved in `output`, so the dashboard opens without MySQL. To only
 
 `python -m pytest` runs the tests.
 
+The `site` folder has a web version of the results. `python make_site.py` updates its data.
+
 ## Things to keep in mind
 
 - The 25% extra supply is an assumption, not data. It can be changed in `config/assumptions.json` or in the dashboard.

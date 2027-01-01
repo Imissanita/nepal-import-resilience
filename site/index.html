@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nepal import resilience</title>
+<meta name="description" content="How much does Nepal depend on a few countries for its imports?">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>What if a country stopped selling to Nepal?</h1>
+  <p id="intro"></p>
+
+  <h2>Try it</h2>
+  <div class="controls">
+    <label>Country that stops <select id="country"></select></label>
+    <label>Share of its supply that stops: <b id="blocked-v"></b><input type="range" id="blocked" min="0" max="100" step="5" value="100"></label>
+    <label>Goods from other countries that get stuck too: <b id="transit-v"></b><input type="range" id="transit" min="0" max="100" step="5" value="0"></label>
+    <label>How much more others can sell: <b id="spare-v"></b><input type="range" id="spare" min="0" max="200" step="5" value="25"></label>
+  </div>
+  <p class="result" id="result" role="status"></p>
+  <p id="alone"></p>
+  <div class="chart tall"><canvas id="gap-chart" role="img" aria-label="Bar chart of lost imports by category, split into covered and still missing"></canvas></div>
+  <p class="note">The sliders are assumptions, not data. The result is for a full year, and only countries that already sell the same product can help.
+    "Get stuck too" is for a border closure, because many goods from other countries arrive through India.</p>
+
+  <h2>Products with the biggest gaps</h2>
+  <div class="scroll"><table id="gaps"></table></div>
+
+  <h2>Who Nepal buys from</h2>
+  <div class="chart"><canvas id="share-chart" role="img" aria-label="Line chart of India's and China's share of imports by year"></canvas></div>
+  <p class="note">2075/76 is missing because the source has no country details for that year.</p>
+
+  <h2>What happened in 2072/73</h2>
+  <p id="history"></p>
+
+  <h2>Can falls be predicted?</h2>
+  <p id="predict"></p>
+
+  <h2>Limits</h2>
+  <p>The data is yearly and in rupees, so it includes inflation and cannot show short shortages. Informal trade across the border is not
+    counted.</p>
+  <footer>
+    <p>Data: <a href="https://doi.org/10.17632/89cjvbr8hx.1">Harmonised Nepal Customs Trade Records</a>, Bishal Khatiwada, 2026 (CC BY 4.0), from Department of Customs reports.</p>
+    <p><a href="https://github.com/Imissanita/nepal-import-resilience">Code on GitHub</a></p>
+    <p>Anita Dhanuk, <a href="https://www.anita-dhanuk.com.np/">portfolio</a></p>
+  </footer>
+</main>
+<script src="chart.umd.js"></script>
+<script src="data.js"></script>
+<script src="helpers.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
