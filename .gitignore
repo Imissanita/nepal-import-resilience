@@ -1,7 +1,8 @@
 .env
 data/*.csv
 data/*.gz
-output/
+# large, and not needed by the dashboard
+output/scenario_products.csv
 __pycache__/
 .pytest_cache/
 venv/

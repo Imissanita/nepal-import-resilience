@@ -1,0 +1,1880 @@
+fiscal_year,partner_code,partner_name,imports_bn,share_pct
+2071/72,IND,India,507.56,64.56
+2071/72,CHN,China,99.28,12.628
+2071/72,ARE,United Arab Emirates,37.74,4.801
+2071/72,IDN,Indonesia,14.78,1.88
+2071/72,THA,Thailand,10.0,1.272
+2071/72,ARG,Argentina,9.14,1.162
+2071/72,DEU,Germany,9.11,1.159
+2071/72,USA,United States,7.85,0.998
+2071/72,MYS,Malaysia,7.21,0.917
+2071/72,FRA,France,6.89,0.877
+2071/72,JPN,Japan,5.8,0.737
+2071/72,SAU,Saudi Arabia,5.36,0.681
+2071/72,CHE,Switzerland,4.76,0.606
+2071/72,VNM,Viet Nam,4.33,0.55
+2071/72,UKR,Ukraine,4.3,0.547
+2071/72,KOR,"Korea, Republic of",4.05,0.515
+2071/72,CAN,Canada,3.59,0.456
+2071/72,ZAF,South Africa,3.34,0.425
+2071/72,SGP,Singapore,3.31,0.421
+2071/72,AUS,Australia,3.23,0.411
+2071/72,BGD,Bangladesh,2.73,0.347
+2071/72,TWN,"Taiwan, Province of China",2.36,0.3
+2071/72,BRA,Brazil,2.24,0.286
+2071/72,PRY,Paraguay,1.94,0.247
+2071/72,GBR,United Kingdom,1.89,0.24
+2071/72,TUR,Turkey,1.84,0.234
+2071/72,ITA,Italy,1.82,0.232
+2071/72,EGY,Egypt,1.49,0.19
+2071/72,CZE,Czech Republic,1.47,0.186
+2071/72,NLD,Netherlands,1.35,0.172
+2071/72,RUS,Russian Federation,1.32,0.168
+2071/72,NZL,New Zealand,1.26,0.16
+2071/72,MMR,Myanmar,1.15,0.147
+2071/72,ESP,Spain,0.84,0.107
+2071/72,BEL,Belgium,0.83,0.106
+2071/72,SWE,Sweden,0.79,0.101
+2071/72,ISR,Israel,0.73,0.093
+2071/72,AUT,Austria,0.71,0.09
+2071/72,MOZ,Mozambique,0.53,0.068
+2071/72,QAT,Qatar,0.51,0.065
+2071/72,GUF,French Guiana,0.48,0.06
+2071/72,PAK,Pakistan,0.43,0.055
+2071/72,FIN,Finland,0.43,0.055
+2071/72,BTN,Bhutan,0.43,0.055
+2071/72,GTM,Guatemala,0.41,0.052
+2071/72,DNK,Denmark,0.33,0.042
+2071/72,BLR,Belarus,0.3,0.039
+2071/72,HKG,Hong Kong,0.24,0.03
+2071/72,MEX,Mexico,0.23,0.029
+2071/72,LAO,Lao People's Democratic Republic,0.22,0.028
+2071/72,IRL,Ireland,0.22,0.027
+2071/72,POL,Poland,0.22,0.029
+2071/72,PHL,Philippines,0.22,0.028
+2071/72,UGA,Uganda,0.21,0.026
+2071/72,OMN,Oman,0.21,0.027
+2071/72,LKA,Sri Lanka,0.2,0.025
+2071/72,ETH,Ethiopia,0.19,0.024
+2071/72,SDN,Sudan,0.15,0.019
+2071/72,NOR,Norway,0.12,0.015
+2071/72,PER,Peru,0.12,0.015
+2071/72,BGR,Bulgaria,0.1,0.013
+2071/72,ROU,Romania,0.1,0.013
+2071/72,CHL,Chile,0.06,0.008
+2071/72,HUN,Hungary,0.06,0.008
+2071/72,SVK,Slovakia,0.06,0.008
+2071/72,ANT,Netherlands Antilles,0.05,0.006
+2071/72,IRN,"Iran, Islamic Republic of",0.05,0.007
+2071/72,MDG,Madagascar,0.05,0.006
+2071/72,URY,Uruguay,0.05,0.006
+2071/72,MLT,Malta,0.05,0.006
+2071/72,MDA,Republic of Moldova,0.04,0.005
+2071/72,KWT,Kuwait,0.04,0.005
+2071/72,MWI,Malawi,0.03,0.004
+2071/72,BHR,Bahrain,0.03,0.003
+2071/72,PRT,Portugal,0.03,0.004
+2071/72,COG,Congo,0.03,0.004
+2071/72,GRC,Greece,0.03,0.003
+2071/72,KAZ,Kazakstan,0.03,0.004
+2071/72,JOR,Jordan,0.03,0.004
+2071/72,TUN,Tunisia,0.03,0.004
+2071/72,GIN,Guinea,0.02,0.002
+2071/72,DOM,Dominican Republic,0.02,0.002
+2071/72,MAR,Morocco,0.02,0.003
+2071/72,PNG,Papua New Guinea,0.02,0.002
+2071/72,TZA,United Republic of Tanzania,0.02,0.002
+2071/72,BOL,Bolivia,0.02,0.002
+2071/72,BLZ,Belize,0.02,0.002
+2071/72,MNG,Mongolia,0.02,0.003
+2071/72,AGO,Angola,0.02,0.003
+2071/72,ECU,Ecuador,0.01,0.001
+2071/72,CYP,Cyprus,0.01,0.001
+2071/72,SVN,Slovenia,0.01,0.001
+2071/72,NGA,Nigeria,0.01,0.001
+2071/72,MDV,Maldives,0.01,0.002
+2071/72,DZA,Algeria,0.01,0.002
+2071/72,IMN,Isle of Man,0.01,0.001
+2071/72,MRT,Mauritania,0.01,0.001
+2071/72,PRI,Puerto Rico,0.01,0.001
+2071/72,LVA,Latvia,0.01,0.001
+2071/72,LUX,Luxembourg,0.01,0.001
+2071/72,LTU,Lithuania,0.01,0.001
+2071/72,CMR,Cameroon,0.01,0.001
+2071/72,COL,Colombia,0.01,0.001
+2071/72,COM,Comoros,0.01,0.001
+2071/72,AND,Andorra,0.01,0.001
+2071/72,KHM,Cambodia,0.01,0.001
+2071/72,AFG,Afghanistan,0.01,0.001
+2071/72,KEN,Kenya,0.01,0.002
+2071/72,CRI,Costa Rica,0.01,0.001
+2071/72,ZMB,Zambia,0.0,0.0
+2071/72,ZWE,Zimbabwe,0.0,0.0
+2071/72,TCA,Turks and Caicos Islands,0.0,0.0
+2071/72,MLI,Mali,0.0,0.0
+2071/72,TGO,Togo,0.0,0.0
+2071/72,SYC,Seychelles,0.0,0.0
+2071/72,TKL,Tokelau,0.0,0.0
+2071/72,VIR,United States Virgin Islands,0.0,0.0
+2071/72,VEN,Venezuela,0.0,0.0
+2071/72,SUR,Suriname,0.0,0.0
+2071/72,UMI,Johnston Island,0.0,0.0
+2071/72,STP,Sao Tome and Principe,0.0,0.0
+2071/72,SLB,Solomon Islands,0.0,0.0
+2071/72,TTO,Trinidad and Tobago,0.0,0.0
+2071/72,SLE,Sierra Leone,0.0,0.0
+2071/72,SLV,El Salvador,0.0,0.0
+2071/72,SRB,Serbia,0.0,0.0
+2071/72,SMR,San Marino,0.0,0.0
+2071/72,CCK,Cocos (Keeling) Islands,0.0,0.0
+2071/72,GUM,Guam,0.0,0.0
+2071/72,GHA,Ghana,0.0,0.0
+2071/72,GEO,Georgia,0.0,0.0
+2071/72,EST,Estonia,0.0,0.0
+2071/72,ERI,Eritrea,0.0,0.0
+2071/72,DJI,Djibouti,0.0,0.0
+2071/72,CYM,Cayman Islands,0.0,0.0
+2071/72,CXR,Christmas Island[Australia],0.0,0.0
+2071/72,CUB,Cuba,0.0,0.0
+2071/72,CPV,Cape Verde,0.0,0.0
+2071/72,CIV,Cote d'Ivoire,0.0,0.0
+2071/72,NIU,Niue,0.0,0.0
+2071/72,CAF,Central African Republic,0.0,0.0
+2071/72,BRN,Brunei Darussalam,0.0,0.0
+2071/72,BRB,Barbados,0.0,0.0
+2071/72,BIH,Bosnia and Herzegovina,0.0,0.0
+2071/72,BHS,Bahamas,0.0,0.0
+2071/72,BEN,Benin,0.0,0.0
+2071/72,BDI,Burundi,0.0,0.0
+2071/72,ATG,Antigua and Barbuda,0.0,0.0
+2071/72,ASM,American Samoa,0.0,0.0
+2071/72,AIA,Anguilla,0.0,0.0
+2071/72,HND,Honduras,0.0,0.0
+2071/72,PAN,Panama,0.0,0.0
+2071/72,NIC,Nicaragua,0.0,0.0
+2071/72,NER,Niger,0.0,0.0
+2071/72,NCL,New Caledonia,0.0,0.0
+2071/72,NAM,Namibia,0.0,0.0
+2071/72,MUS,Mauritius,0.0,0.0
+2071/72,GUY,Guyana,0.0,0.0
+2071/72,MKD,The former Yugoslav Rep. Macedonia,0.0,0.0
+2071/72,MCO,Monaco,0.0,0.0
+2071/72,MAC,Macau,0.0,0.0
+2071/72,LBR,Liberia,0.0,0.0
+2071/72,LIE,Liechtenstein,0.0,0.0
+2071/72,HRV,Croatia,0.0,0.0
+2071/72,HTI,Haiti,0.0,0.0
+2071/72,IOT,British Indian Ocean Territory,0.0,0.0
+2071/72,IRQ,Iraq,0.0,0.0
+2071/72,ISL,Iceland,0.0,0.001
+2071/72,KGZ,Kyrgyzstan,0.0,0.0
+2071/72,KNA,Saint Kitts and Nevis,0.0,0.0
+2071/72,LBN,Lebanon,0.0,0.0
+2072/73,IND,India,483.31,62.385
+2072/73,CHN,China,116.12,14.988
+2072/73,ARE,United Arab Emirates,16.95,2.188
+2072/73,CHE,Switzerland,11.24,1.451
+2072/73,IDN,Indonesia,10.97,1.416
+2072/73,THA,Thailand,10.12,1.306
+2072/73,USA,United States,8.59,1.109
+2072/73,ARG,Argentina,8.15,1.053
+2072/73,JPN,Japan,7.58,0.978
+2072/73,FRA,France,7.15,0.923
+2072/73,CAN,Canada,6.82,0.881
+2072/73,MYS,Malaysia,6.73,0.869
+2072/73,VNM,Viet Nam,6.13,0.791
+2072/73,SAU,Saudi Arabia,6.09,0.786
+2072/73,AUS,Australia,5.08,0.655
+2072/73,KOR,"Korea, Republic of",4.99,0.645
+2072/73,XNS,Not_Specified,4.47,0.577
+2072/73,DEU,Germany,4.31,0.556
+2072/73,BGD,Bangladesh,4.04,0.521
+2072/73,SGP,Singapore,3.82,0.494
+2072/73,BRA,Brazil,3.71,0.479
+2072/73,TUR,Turkey,3.62,0.467
+2072/73,UKR,Ukraine,3.45,0.445
+2072/73,ZAF,South Africa,3.13,0.404
+2072/73,TWN,"Taiwan, Province of China",2.9,0.375
+2072/73,PRY,Paraguay,2.87,0.371
+2072/73,GBR,United Kingdom,2.14,0.276
+2072/73,MMR,Myanmar,1.64,0.212
+2072/73,EGY,Egypt,1.56,0.201
+2072/73,NLD,Netherlands,1.48,0.191
+2072/73,ITA,Italy,1.41,0.182
+2072/73,NZL,New Zealand,1.18,0.152
+2072/73,SWE,Sweden,1.12,0.144
+2072/73,HKG,Hong Kong,1.05,0.135
+2072/73,JOR,Jordan,0.99,0.127
+2072/73,ISR,Israel,0.78,0.101
+2072/73,ESP,Spain,0.77,0.099
+2072/73,RUS,Russian Federation,0.72,0.092
+2072/73,BEL,Belgium,0.72,0.093
+2072/73,LBR,Liberia,0.58,0.075
+2072/73,DNK,Denmark,0.47,0.061
+2072/73,BTN,Bhutan,0.46,0.06
+2072/73,URY,Uruguay,0.41,0.053
+2072/73,FIN,Finland,0.38,0.049
+2072/73,GTM,Guatemala,0.37,0.047
+2072/73,PHL,Philippines,0.33,0.043
+2072/73,IRL,Ireland,0.29,0.037
+2072/73,PAK,Pakistan,0.27,0.035
+2072/73,QAT,Qatar,0.27,0.035
+2072/73,CZE,Czech Republic,0.26,0.034
+2072/73,AUT,Austria,0.26,0.033
+2072/73,POL,Poland,0.25,0.032
+2072/73,BGR,Bulgaria,0.24,0.031
+2072/73,LKA,Sri Lanka,0.2,0.025
+2072/73,MEX,Mexico,0.16,0.021
+2072/73,MOZ,Mozambique,0.15,0.019
+2072/73,HUN,Hungary,0.12,0.016
+2072/73,PER,Peru,0.1,0.014
+2072/73,NOR,Norway,0.1,0.012
+2072/73,AFG,Afghanistan,0.09,0.011
+2072/73,OMN,Oman,0.08,0.011
+2072/73,SVK,Slovakia,0.06,0.007
+2072/73,CHL,Chile,0.06,0.007
+2072/73,GRC,Greece,0.06,0.007
+2072/73,TZA,United Republic of Tanzania,0.05,0.006
+2072/73,ETH,Ethiopia,0.05,0.007
+2072/73,HRV,Croatia,0.05,0.006
+2072/73,MDG,Madagascar,0.05,0.006
+2072/73,BHR,Bahrain,0.05,0.007
+2072/73,KEN,Kenya,0.05,0.006
+2072/73,KWT,Kuwait,0.04,0.005
+2072/73,DOM,Dominican Republic,0.03,0.004
+2072/73,PRT,Portugal,0.03,0.004
+2072/73,NER,Niger,0.03,0.004
+2072/73,LBN,Lebanon,0.03,0.003
+2072/73,BRN,Brunei Darussalam,0.03,0.003
+2072/73,MLT,Malta,0.03,0.004
+2072/73,LVA,Latvia,0.02,0.003
+2072/73,LUX,Luxembourg,0.02,0.002
+2072/73,ECU,Ecuador,0.02,0.003
+2072/73,BOL,Bolivia,0.02,0.002
+2072/73,ROU,Romania,0.02,0.003
+2072/73,CRI,Costa Rica,0.02,0.002
+2072/73,CMR,Cameroon,0.01,0.001
+2072/73,LTU,Lithuania,0.01,0.001
+2072/73,MAR,Morocco,0.01,0.002
+2072/73,SHN,Saint Helena,0.01,0.001
+2072/73,KHM,Cambodia,0.01,0.002
+2072/73,GEO,Georgia,0.01,0.001
+2072/73,PRI,Puerto Rico,0.01,0.001
+2072/73,DJI,Djibouti,0.01,0.001
+2072/73,COL,Colombia,0.01,0.002
+2072/73,NIC,Nicaragua,0.01,0.001
+2072/73,IOT,British Indian Ocean Territory,0.01,0.001
+2072/73,IRN,"Iran, Islamic Republic of",0.01,0.001
+2072/73,CYP,Cyprus,0.01,0.001
+2072/73,NAM,Namibia,0.01,0.001
+2072/73,SVN,Slovenia,0.01,0.002
+2072/73,SUR,Suriname,0.0,0.001
+2072/73,SDN,Sudan,0.0,0.0
+2072/73,BLR,Belarus,0.0,0.0
+2072/73,ZWE,Zimbabwe,0.0,0.0
+2072/73,SEN,Senegal,0.0,0.0
+2072/73,BLZ,Belize,0.0,0.0
+2072/73,BIH,Bosnia and Herzegovina,0.0,0.0
+2072/73,SYR,Syrian Arab Republic,0.0,0.0
+2072/73,TTO,Trinidad and Tobago,0.0,0.0
+2072/73,ASM,American Samoa,0.0,0.0
+2072/73,VEN,Venezuela,0.0,0.0
+2072/73,VCT,Saint Vincent and the Grenadines,0.0,0.0
+2072/73,ATG,Antigua and Barbuda,0.0,0.0
+2072/73,AND,Andorra,0.0,0.001
+2072/73,UMI,Johnston Island,0.0,0.0
+2072/73,AIA,Anguilla,0.0,0.0
+2072/73,ZMB,Zambia,0.0,0.0
+2072/73,UGA,Uganda,0.0,0.0
+2072/73,BEN,Benin,0.0,0.0
+2072/73,TUN,Tunisia,0.0,0.0
+2072/73,SLE,Sierra Leone,0.0,0.0
+2072/73,TLS,East Timor,0.0,0.0
+2072/73,TGO,Togo,0.0,0.0
+2072/73,TCD,Chad,0.0,0.0
+2072/73,SYC,Seychelles,0.0,0.0
+2072/73,BHS,Bahamas,0.0,0.0
+2072/73,STP,Sao Tome and Principe,0.0,0.0
+2072/73,SRB,Serbia,0.0,0.0
+2072/73,SOM,Somalia,0.0,0.0
+2072/73,SMR,San Marino,0.0,0.0
+2072/73,SLV,El Salvador,0.0,0.0
+2072/73,GLP,Guadeloupe,0.0,0.0
+2072/73,JAM,Jamaica,0.0,0.0
+2072/73,COG,Congo,0.0,0.0
+2072/73,ISL,Iceland,0.0,0.0
+2072/73,IRQ,Iraq,0.0,0.0
+2072/73,COK,Cook Islands,0.0,0.0
+2072/73,IMN,Isle of Man,0.0,0.0
+2072/73,HTI,Haiti,0.0,0.0
+2072/73,HND,Honduras,0.0,0.0
+2072/73,COM,Comoros,0.0,0.001
+2072/73,GUY,Guyana,0.0,0.0
+2072/73,GRD,Grenada,0.0,0.0
+2072/73,PAN,Panama,0.0,0.0
+2072/73,GIN,Guinea,0.0,0.0
+2072/73,GHA,Ghana,0.0,0.0
+2072/73,CPV,Cape Verde,0.0,0.0
+2072/73,FRO,Faeroe Islands,0.0,0.0
+2072/73,EST,Estonia,0.0,0.0
+2072/73,CUB,Cuba,0.0,0.0
+2072/73,ERI,Eritrea,0.0,0.0
+2072/73,CXR,Christmas Island[Australia],0.0,0.0
+2072/73,CYM,Cayman Islands,0.0,0.0
+2072/73,PCN,Pitcairn,0.0,0.0
+2072/73,KAZ,Kazakstan,0.0,0.0
+2072/73,BRB,Barbados,0.0,0.0
+2072/73,NIU,Niue,0.0,0.0
+2072/73,NGA,Nigeria,0.0,0.0
+2072/73,NCL,New Caledonia,0.0,0.0
+2072/73,MUS,Mauritius,0.0,0.0
+2072/73,MSR,Montserrat,0.0,0.0
+2072/73,MRT,Mauritania,0.0,0.0
+2072/73,MNG,Mongolia,0.0,0.0
+2072/73,BWA,Botswana,0.0,0.0
+2072/73,MLI,Mali,0.0,0.0
+2072/73,MDA,Republic of Moldova,0.0,0.0
+2072/73,CIV,Cote d'Ivoire,0.0,0.0
+2072/73,KGZ,Kyrgyzstan,0.0,0.0
+2072/73,KIR,Kiribati,0.0,0.0
+2072/73,CCK,Cocos (Keeling) Islands,0.0,0.0
+2072/73,LAO,Lao People's Democratic Republic,0.0,0.0
+2072/73,CAF,Central African Republic,0.0,0.0
+2072/73,LCA,Saint Lucia,0.0,0.0
+2072/73,MCO,Monaco,0.0,0.0
+2072/73,MDV,Maldives,0.0,0.0
+2073/74,IND,India,641.42,65.165
+2073/74,CHN,China,129.88,13.195
+2073/74,ARE,United Arab Emirates,29.2,2.966
+2073/74,FRA,France,13.35,1.356
+2073/74,IDN,Indonesia,11.84,1.203
+2073/74,ARG,Argentina,11.68,1.187
+2073/74,THA,Thailand,10.64,1.081
+2073/74,KOR,"Korea, Republic of",8.94,0.908
+2073/74,CAN,Canada,8.9,0.904
+2073/74,USA,United States,8.46,0.86
+2073/74,MYS,Malaysia,8.08,0.821
+2073/74,SAU,Saudi Arabia,7.79,0.792
+2073/74,VNM,Viet Nam,7.58,0.77
+2073/74,UKR,Ukraine,7.49,0.761
+2073/74,JPN,Japan,6.68,0.678
+2073/74,AUS,Australia,5.3,0.539
+2073/74,ZAF,South Africa,4.79,0.486
+2073/74,DEU,Germany,4.35,0.442
+2073/74,BGD,Bangladesh,4.23,0.429
+2073/74,CHE,Switzerland,4.08,0.415
+2073/74,SGP,Singapore,4.05,0.411
+2073/74,TUR,Turkey,3.16,0.321
+2073/74,HKG,Hong Kong,2.95,0.299
+2073/74,GBR,United Kingdom,2.84,0.289
+2073/74,XNS,Not_Specified,2.56,0.26
+2073/74,MMR,Myanmar,2.51,0.255
+2073/74,EGY,Egypt,2.44,0.248
+2073/74,TWN,"Taiwan, Province of China",2.24,0.227
+2073/74,BRA,Brazil,2.23,0.226
+2073/74,PRY,Paraguay,2.14,0.217
+2073/74,GTM,Guatemala,1.91,0.194
+2073/74,BEL,Belgium,1.64,0.167
+2073/74,NLD,Netherlands,1.64,0.167
+2073/74,EUN,European Union,1.53,0.156
+2073/74,ITA,Italy,1.44,0.146
+2073/74,ISR,Israel,1.3,0.132
+2073/74,NZL,New Zealand,1.07,0.109
+2073/74,CZE,Czech Republic,0.89,0.09
+2073/74,RUS,Russian Federation,0.88,0.09
+2073/74,ESP,Spain,0.66,0.067
+2073/74,DNK,Denmark,0.57,0.058
+2073/74,JOR,Jordan,0.53,0.054
+2073/74,BTN,Bhutan,0.53,0.054
+2073/74,MEX,Mexico,0.51,0.052
+2073/74,AUT,Austria,0.47,0.048
+2073/74,POL,Poland,0.46,0.047
+2073/74,IRL,Ireland,0.46,0.047
+2073/74,QAT,Qatar,0.45,0.045
+2073/74,PAK,Pakistan,0.44,0.044
+2073/74,PHL,Philippines,0.37,0.038
+2073/74,SWE,Sweden,0.35,0.036
+2073/74,NGA,Nigeria,0.32,0.032
+2073/74,OMN,Oman,0.31,0.031
+2073/74,FIN,Finland,0.26,0.027
+2073/74,TGO,Togo,0.23,0.024
+2073/74,BGR,Bulgaria,0.23,0.023
+2073/74,ETH,Ethiopia,0.21,0.021
+2073/74,BEN,Benin,0.2,0.02
+2073/74,BOL,Bolivia,0.2,0.02
+2073/74,MLI,Mali,0.19,0.019
+2073/74,LKA,Sri Lanka,0.17,0.017
+2073/74,BHR,Bahrain,0.15,0.015
+2073/74,MOZ,Mozambique,0.14,0.015
+2073/74,GHA,Ghana,0.12,0.012
+2073/74,PRT,Portugal,0.1,0.011
+2073/74,NOR,Norway,0.1,0.01
+2073/74,MDG,Madagascar,0.08,0.008
+2073/74,HUN,Hungary,0.08,0.008
+2073/74,SYC,Seychelles,0.08,0.008
+2073/74,PER,Peru,0.07,0.007
+2073/74,UGA,Uganda,0.07,0.007
+2073/74,TZA,United Republic of Tanzania,0.06,0.006
+2073/74,LBR,Liberia,0.06,0.006
+2073/74,UZB,Uzbekistan,0.06,0.006
+2073/74,ROU,Romania,0.06,0.006
+2073/74,BLR,Belarus,0.05,0.005
+2073/74,KWT,Kuwait,0.05,0.005
+2073/74,BRN,Brunei Darussalam,0.05,0.005
+2073/74,CHL,Chile,0.05,0.006
+2073/74,LTU,Lithuania,0.05,0.005
+2073/74,KEN,Kenya,0.04,0.004
+2073/74,BLZ,Belize,0.04,0.004
+2073/74,URY,Uruguay,0.04,0.004
+2073/74,ATG,Antigua and Barbuda,0.03,0.003
+2073/74,LUX,Luxembourg,0.03,0.003
+2073/74,SUR,Suriname,0.03,0.003
+2073/74,SVK,Slovakia,0.03,0.003
+2073/74,KHM,Cambodia,0.03,0.003
+2073/74,MLT,Malta,0.02,0.002
+2073/74,DOM,Dominican Republic,0.02,0.002
+2073/74,DJI,Djibouti,0.02,0.002
+2073/74,LVA,Latvia,0.02,0.002
+2073/74,COM,Comoros,0.02,0.002
+2073/74,BVT,Bouvet Island,0.02,0.002
+2073/74,CRI,Costa Rica,0.02,0.002
+2073/74,LBN,Lebanon,0.02,0.002
+2073/74,GUY,Guyana,0.01,0.001
+2073/74,GRC,Greece,0.01,0.001
+2073/74,HRV,Croatia,0.01,0.001
+2073/74,HTI,Haiti,0.01,0.001
+2073/74,IMN,Isle of Man,0.01,0.001
+2073/74,IRN,"Iran, Islamic Republic of",0.01,0.001
+2073/74,IRQ,Iraq,0.01,0.001
+2073/74,TUN,Tunisia,0.01,0.001
+2073/74,ECU,Ecuador,0.01,0.001
+2073/74,SLE,Sierra Leone,0.01,0.001
+2073/74,NAM,Namibia,0.01,0.001
+2073/74,BIH,Bosnia and Herzegovina,0.01,0.001
+2073/74,CYP,Cyprus,0.01,0.001
+2073/74,SVN,Slovenia,0.01,0.001
+2073/74,TKL,Tokelau,0.0,0.0
+2073/74,CUB,Cuba,0.0,0.0
+2073/74,CXR,Christmas Island[Australia],0.0,0.0
+2073/74,COL,Colombia,0.0,0.0
+2073/74,CPV,Cape Verde,0.0,0.0
+2073/74,MCO,Monaco,0.0,0.0
+2073/74,CMR,Cameroon,0.0,0.0
+2073/74,UMI,Johnston Island,0.0,0.0
+2073/74,CIV,Cote d'Ivoire,0.0,0.0
+2073/74,CCK,Cocos (Keeling) Islands,0.0,0.0
+2073/74,CAF,Central African Republic,0.0,0.0
+2073/74,VCT,Saint Vincent and the Grenadines,0.0,0.0
+2073/74,XOC,Other Countries,0.0,0.0
+2073/74,YEM,Yemen,0.0,0.0
+2073/74,AGO,Angola,0.0,0.0
+2073/74,MDA,Republic of Moldova,0.0,0.0
+2073/74,SSD,South Sudan,0.0,0.0
+2073/74,AFG,Afghanistan,0.0,0.0
+2073/74,MAR,Morocco,0.0,0.0
+2073/74,MNG,Mongolia,0.0,0.0
+2073/74,MUS,Mauritius,0.0,0.0
+2073/74,LSO,Lesotho,0.0,0.0
+2073/74,NCL,New Caledonia,0.0,0.0
+2073/74,NER,Niger,0.0,0.0
+2073/74,LIE,Liechtenstein,0.0,0.0
+2073/74,NIC,Nicaragua,0.0,0.0
+2073/74,LCA,Saint Lucia,0.0,0.0
+2073/74,LAO,Lao People's Democratic Republic,0.0,0.0
+2073/74,PRI,Puerto Rico,0.0,0.0
+2073/74,IOT,British Indian Ocean Territory,0.0,0.0
+2073/74,DMA,Dominica,0.0,0.0
+2073/74,SRB,Serbia,0.0,0.0
+2073/74,SMR,San Marino,0.0,0.0
+2073/74,SLV,El Salvador,0.0,0.0
+2073/74,SEN,Senegal,0.0,0.0
+2073/74,SDN,Sudan,0.0,0.0
+2073/74,EST,Estonia,0.0,0.0
+2073/74,GEO,Georgia,0.0,0.0
+2073/74,HND,Honduras,0.0,0.0
+2074/75,IND,India,814.1,65.399
+2074/75,CHN,China,159.99,12.852
+2074/75,XNS,Not_Specified,33.96,2.728
+2074/75,FRA,France,20.84,1.674
+2074/75,VNM,Viet Nam,13.53,1.087
+2074/75,THA,Thailand,13.13,1.055
+2074/75,ARE,United Arab Emirates,12.92,1.038
+2074/75,IDN,Indonesia,12.47,1.002
+2074/75,ARG,Argentina,10.23,0.822
+2074/75,KOR,"Korea, Republic of",10.16,0.817
+2074/75,MYS,Malaysia,10.03,0.806
+2074/75,USA,United States,9.89,0.795
+2074/75,SAU,Saudi Arabia,9.01,0.723
+2074/75,CAN,Canada,8.01,0.644
+2074/75,DEU,Germany,7.87,0.632
+2074/75,JPN,Japan,7.75,0.623
+2074/75,PAK,Pakistan,6.3,0.506
+2074/75,CHE,Switzerland,5.99,0.481
+2074/75,ZAF,South Africa,5.99,0.481
+2074/75,AUS,Australia,5.65,0.454
+2074/75,BRA,Brazil,5.38,0.432
+2074/75,UKR,Ukraine,4.94,0.397
+2074/75,BGD,Bangladesh,4.79,0.385
+2074/75,MMR,Myanmar,4.12,0.331
+2074/75,SGP,Singapore,3.92,0.315
+2074/75,TWN,"Taiwan, Province of China",3.32,0.267
+2074/75,RUS,Russian Federation,3.2,0.257
+2074/75,EGY,Egypt,2.96,0.238
+2074/75,TUR,Turkey,2.7,0.217
+2074/75,GBR,United Kingdom,2.64,0.212
+2074/75,OMN,Oman,2.24,0.18
+2074/75,NLD,Netherlands,2.12,0.17
+2074/75,BEL,Belgium,1.96,0.157
+2074/75,PRY,Paraguay,1.92,0.154
+2074/75,ITA,Italy,1.83,0.147
+2074/75,BTN,Bhutan,1.64,0.132
+2074/75,ISR,Israel,1.56,0.125
+2074/75,JOR,Jordan,1.36,0.109
+2074/75,HKG,Hong Kong,1.03,0.082
+2074/75,NZL,New Zealand,1.03,0.083
+2074/75,CZE,Czech Republic,0.95,0.076
+2074/75,BHR,Bahrain,0.91,0.073
+2074/75,PHL,Philippines,0.83,0.066
+2074/75,ESP,Spain,0.81,0.065
+2074/75,AUT,Austria,0.79,0.063
+2074/75,QAT,Qatar,0.78,0.062
+2074/75,MOZ,Mozambique,0.75,0.06
+2074/75,SWE,Sweden,0.71,0.057
+2074/75,POL,Poland,0.56,0.045
+2074/75,DNK,Denmark,0.53,0.042
+2074/75,MEX,Mexico,0.48,0.039
+2074/75,IRL,Ireland,0.39,0.031
+2074/75,LKA,Sri Lanka,0.31,0.025
+2074/75,MWI,Malawi,0.27,0.022
+2074/75,FIN,Finland,0.25,0.02
+2074/75,LTU,Lithuania,0.25,0.02
+2074/75,SVK,Slovakia,0.23,0.018
+2074/75,NOR,Norway,0.23,0.018
+2074/75,TZA,United Republic of Tanzania,0.2,0.016
+2074/75,KEN,Kenya,0.2,0.016
+2074/75,MAR,Morocco,0.19,0.015
+2074/75,GTM,Guatemala,0.19,0.015
+2074/75,MDG,Madagascar,0.13,0.011
+2074/75,ROU,Romania,0.13,0.011
+2074/75,HUN,Hungary,0.11,0.009
+2074/75,MDA,Republic of Moldova,0.1,0.008
+2074/75,NGA,Nigeria,0.09,0.008
+2074/75,BGR,Bulgaria,0.09,0.008
+2074/75,CHL,Chile,0.08,0.007
+2074/75,LVA,Latvia,0.07,0.006
+2074/75,PRT,Portugal,0.05,0.004
+2074/75,MLT,Malta,0.05,0.004
+2074/75,GRC,Greece,0.05,0.004
+2074/75,CYP,Cyprus,0.04,0.003
+2074/75,CRI,Costa Rica,0.04,0.003
+2074/75,PER,Peru,0.04,0.003
+2074/75,BLR,Belarus,0.04,0.003
+2074/75,KWT,Kuwait,0.03,0.002
+2074/75,LUX,Luxembourg,0.03,0.002
+2074/75,VEN,Venezuela,0.03,0.002
+2074/75,MUS,Mauritius,0.02,0.001
+2074/75,NAM,Namibia,0.02,0.002
+2074/75,DOM,Dominican Republic,0.02,0.001
+2074/75,SDN,Sudan,0.02,0.002
+2074/75,ECU,Ecuador,0.02,0.002
+2074/75,ETH,Ethiopia,0.02,0.002
+2074/75,UZB,Uzbekistan,0.02,0.002
+2074/75,KHM,Cambodia,0.02,0.002
+2074/75,TGO,Togo,0.02,0.002
+2074/75,MLI,Mali,0.01,0.001
+2074/75,BEN,Benin,0.01,0.0
+2074/75,EST,Estonia,0.01,0.0
+2074/75,UGA,Uganda,0.01,0.001
+2074/75,TKL,Tokelau,0.01,0.001
+2074/75,IRN,"Iran, Islamic Republic of",0.01,0.001
+2074/75,COM,Comoros,0.01,0.001
+2074/75,SUR,Suriname,0.01,0.001
+2074/75,SVN,Slovenia,0.01,0.001
+2074/75,MNE,Montenegro,0.01,0.0
+2074/75,LBN,Lebanon,0.01,0.0
+2074/75,NIC,Nicaragua,0.01,0.0
+2074/75,MNG,Mongolia,0.01,0.001
+2074/75,SMR,San Marino,0.0,0.0
+2074/75,BRN,Brunei Darussalam,0.0,0.0
+2074/75,SLV,El Salvador,0.0,0.0
+2074/75,SRB,Serbia,0.0,0.0
+2074/75,AFG,Afghanistan,0.0,0.0
+2074/75,VAT,Holy See (Vatican),0.0,0.0
+2074/75,VCT,Saint Vincent and the Grenadines,0.0,0.0
+2074/75,TUN,Tunisia,0.0,0.0
+2074/75,YEM,Yemen,0.0,0.0
+2074/75,XOC,Other Countries,0.0,0.0
+2074/75,SYR,Syrian Arab Republic,0.0,0.0
+2074/75,ASM,American Samoa,0.0,0.0
+2074/75,TCA,Turks and Caicos Islands,0.0,0.0
+2074/75,GIN,Guinea,0.0,0.0
+2074/75,CCK,Cocos (Keeling) Islands,0.0,0.0
+2074/75,CIV,Cote d'Ivoire,0.0,0.0
+2074/75,CMR,Cameroon,0.0,0.0
+2074/75,COL,Colombia,0.0,0.0
+2074/75,CPV,Cape Verde,0.0,0.0
+2074/75,CUB,Cuba,0.0,0.0
+2074/75,CXR,Christmas Island[Australia],0.0,0.0
+2074/75,BOL,Bolivia,0.0,0.0
+2074/75,DMA,Dominica,0.0,0.0
+2074/75,GEO,Georgia,0.0,0.0
+2074/75,GHA,Ghana,0.0,0.0
+2074/75,HND,Honduras,0.0,0.0
+2074/75,HRV,Croatia,0.0,0.0
+2074/75,HTI,Haiti,0.0,0.0
+2074/75,MDV,Maldives,0.0,0.0
+2074/75,SEN,Senegal,0.0,0.0
+2074/75,PRI,Puerto Rico,0.0,0.0
+2074/75,MKD,The former Yugoslav Rep. Macedonia,0.0,0.0
+2074/75,BIH,Bosnia and Herzegovina,0.0,0.0
+2074/75,MCO,Monaco,0.0,0.0
+2074/75,LIE,Liechtenstein,0.0,0.0
+2074/75,LAO,Lao People's Democratic Republic,0.0,0.0
+2074/75,KAZ,Kazakstan,0.0,0.0
+2074/75,SLE,Sierra Leone,0.0,0.0
+2074/75,ISL,Iceland,0.0,0.0
+2074/75,IRQ,Iraq,0.0,0.0
+2074/75,IOT,British Indian Ocean Territory,0.0,0.0
+2074/75,IMN,Isle of Man,0.0,0.0
+2076/77,IND,India,735.29,61.438
+2076/77,CHN,China,181.92,15.201
+2076/77,IDN,Indonesia,30.81,2.574
+2076/77,USA,United States,23.55,1.968
+2076/77,ARE,United Arab Emirates,18.15,1.516
+2076/77,CAN,Canada,16.74,1.399
+2076/77,ARG,Argentina,16.02,1.339
+2076/77,FRA,France,11.3,0.944
+2076/77,MYS,Malaysia,10.43,0.872
+2076/77,UKR,Ukraine,10.22,0.854
+2076/77,ZAF,South Africa,10.06,0.841
+2076/77,KOR,"Korea, Republic of",9.67,0.808
+2076/77,THA,Thailand,9.37,0.783
+2076/77,VNM,Viet Nam,7.9,0.66
+2076/77,CHE,Switzerland,7.78,0.65
+2076/77,SAU,Saudi Arabia,7.44,0.622
+2076/77,JPN,Japan,7.16,0.598
+2076/77,OMN,Oman,6.08,0.508
+2076/77,DEU,Germany,5.45,0.455
+2076/77,BGD,Bangladesh,5.29,0.442
+2076/77,TUR,Turkey,5.08,0.425
+2076/77,AUS,Australia,4.83,0.403
+2076/77,SGP,Singapore,4.49,0.375
+2076/77,ITA,Italy,4.16,0.348
+2076/77,POL,Poland,4.03,0.337
+2076/77,BRA,Brazil,3.49,0.292
+2076/77,PAK,Pakistan,3.47,0.29
+2076/77,XNS,Not_Specified,3.28,0.274
+2076/77,MMR,Myanmar,3.25,0.271
+2076/77,GBR,United Kingdom,3.12,0.261
+2076/77,TWN,"Taiwan, Province of China",2.42,0.202
+2076/77,RUS,Russian Federation,2.31,0.193
+2076/77,HKG,Hong Kong,2.01,0.168
+2076/77,BEL,Belgium,1.76,0.147
+2076/77,NLD,Netherlands,1.68,0.141
+2076/77,PRY,Paraguay,1.28,0.107
+2076/77,ISR,Israel,1.13,0.094
+2076/77,BTN,Bhutan,1.12,0.093
+2076/77,NZL,New Zealand,1.08,0.09
+2076/77,JOR,Jordan,1.07,0.089
+2076/77,ROU,Romania,0.96,0.08
+2076/77,GTM,Guatemala,0.92,0.077
+2076/77,CZE,Czech Republic,0.9,0.075
+2076/77,ESP,Spain,0.66,0.055
+2076/77,PHL,Philippines,0.59,0.049
+2076/77,PNG,Papua New Guinea,0.59,0.049
+2076/77,BGR,Bulgaria,0.58,0.048
+2076/77,AUT,Austria,0.5,0.042
+2076/77,SWE,Sweden,0.45,0.038
+2076/77,MEX,Mexico,0.43,0.036
+2076/77,QAT,Qatar,0.42,0.035
+2076/77,IRL,Ireland,0.41,0.034
+2076/77,LTU,Lithuania,0.34,0.028
+2076/77,DNK,Denmark,0.28,0.023
+2076/77,FIN,Finland,0.28,0.024
+2076/77,TZA,United Republic of Tanzania,0.27,0.022
+2076/77,NOR,Norway,0.22,0.018
+2076/77,XMC,Many Countries,0.22,0.019
+2076/77,LKA,Sri Lanka,0.21,0.018
+2076/77,CHL,Chile,0.17,0.014
+2076/77,KWT,Kuwait,0.12,0.01
+2076/77,NGA,Nigeria,0.11,0.009
+2076/77,EGY,Egypt,0.11,0.009
+2076/77,HUN,Hungary,0.08,0.006
+2076/77,BHR,Bahrain,0.08,0.007
+2076/77,GAB,Gabon,0.07,0.006
+2076/77,VEN,Venezuela,0.06,0.005
+2076/77,MNG,Mongolia,0.06,0.005
+2076/77,BEN,Benin,0.06,0.005
+2076/77,KHM,Cambodia,0.06,0.005
+2076/77,PRT,Portugal,0.06,0.005
+2076/77,KEN,Kenya,0.06,0.005
+2076/77,MAR,Morocco,0.05,0.005
+2076/77,URY,Uruguay,0.05,0.004
+2076/77,MDG,Madagascar,0.05,0.004
+2076/77,CYP,Cyprus,0.05,0.004
+2076/77,MOZ,Mozambique,0.04,0.003
+2076/77,SVN,Slovenia,0.03,0.003
+2076/77,SVK,Slovakia,0.03,0.003
+2076/77,SUR,Suriname,0.03,0.003
+2076/77,PER,Peru,0.03,0.002
+2076/77,UGA,Uganda,0.03,0.002
+2076/77,LVA,Latvia,0.02,0.002
+2076/77,NAM,Namibia,0.02,0.002
+2076/77,SRB,Serbia,0.02,0.002
+2076/77,MDA,Republic of Moldova,0.02,0.001
+2076/77,NER,Niger,0.02,0.001
+2076/77,CCK,Cocos (Keeling) Islands,0.02,0.002
+2076/77,PRI,Puerto Rico,0.02,0.002
+2076/77,LUX,Luxembourg,0.02,0.002
+2076/77,GRC,Greece,0.02,0.002
+2076/77,DOM,Dominican Republic,0.02,0.002
+2076/77,ETH,Ethiopia,0.02,0.002
+2076/77,GIN,Guinea,0.02,0.002
+2076/77,CRI,Costa Rica,0.02,0.002
+2076/77,PRK,"Korea, Democratic People's Rep. of",0.01,0.001
+2076/77,NIC,Nicaragua,0.01,0.001
+2076/77,EST,Estonia,0.01,0.0
+2076/77,ISL,Iceland,0.01,0.0
+2076/77,MWI,Malawi,0.01,0.001
+2076/77,IRN,"Iran, Islamic Republic of",0.01,0.001
+2076/77,MLT,Malta,0.01,0.001
+2076/77,DZA,Algeria,0.01,0.0
+2076/77,LBN,Lebanon,0.01,0.001
+2076/77,LBR,Liberia,0.01,0.001
+2076/77,HTI,Haiti,0.0,0.0
+2076/77,SEN,Senegal,0.0,0.0
+2076/77,SMR,San Marino,0.0,0.0
+2076/77,HRV,Croatia,0.0,0.0
+2076/77,SLV,El Salvador,0.0,0.0
+2076/77,HND,Honduras,0.0,0.0
+2076/77,GUY,Guyana,0.0,0.0
+2076/77,SLE,Sierra Leone,0.0,0.0
+2076/77,ECU,Ecuador,0.0,0.0
+2076/77,SWZ,Swaziland,0.0,0.0
+2076/77,LIE,Liechtenstein,0.0,0.0
+2076/77,SYR,Syrian Arab Republic,0.0,0.0
+2076/77,UMI,Johnston Island,0.0,0.0
+2076/77,ABW,Aruba,0.0,0.0
+2076/77,AFG,Afghanistan,0.0,0.0
+2076/77,ALB,Albania,0.0,0.0
+2076/77,VGB,British Virgin Islands,0.0,0.0
+2076/77,GEO,Georgia,0.0,0.0
+2076/77,VAT,Holy See (Vatican),0.0,0.0
+2076/77,AND,Andorra,0.0,0.0
+2076/77,GHA,Ghana,0.0,0.0
+2076/77,TCA,Turks and Caicos Islands,0.0,0.0
+2076/77,ASM,American Samoa,0.0,0.0
+2076/77,GMB,Gambia,0.0,0.0
+2076/77,ATA,Antarctica,0.0,0.0
+2076/77,ATG,Antigua and Barbuda,0.0,0.0
+2076/77,TUN,Tunisia,0.0,0.0
+2076/77,TKL,Tokelau,0.0,0.0
+2076/77,TJK,Tajikistan,0.0,0.0
+2076/77,TGO,Togo,0.0,0.0
+2076/77,MLI,Mali,0.0,0.0
+2076/77,NCL,New Caledonia,0.0,0.0
+2076/77,KGZ,Kyrgyzstan,0.0,0.0
+2076/77,COL,Colombia,0.0,0.0
+2076/77,MUS,Mauritius,0.0,0.0
+2076/77,MSR,Montserrat,0.0,0.0
+2076/77,MRT,Mauritania,0.0,0.0
+2076/77,KIR,Kiribati,0.0,0.0
+2076/77,CPV,Cape Verde,0.0,0.0
+2076/77,IMN,Isle of Man,0.0,0.0
+2076/77,MKD,The former Yugoslav Rep. Macedonia,0.0,0.0
+2076/77,MHL,Marshall Islands,0.0,0.0
+2076/77,LAO,Lao People's Democratic Republic,0.0,0.0
+2076/77,MDV,Maldives,0.0,0.0
+2076/77,MCO,Monaco,0.0,0.0
+2076/77,LCA,Saint Lucia,0.0,0.0
+2076/77,SDN,Sudan,0.0,0.0
+2076/77,PAN,Panama,0.0,0.0
+2076/77,KAZ,Kazakstan,0.0,0.0
+2076/77,BHS,Bahamas,0.0,0.0
+2076/77,BIH,Bosnia and Herzegovina,0.0,0.0
+2076/77,BLR,Belarus,0.0,0.0
+2076/77,IOT,British Indian Ocean Territory,0.0,0.0
+2076/77,BRN,Brunei Darussalam,0.0,0.0
+2076/77,CAF,Central African Republic,0.0,0.0
+2076/77,IRQ,Iraq,0.0,0.0
+2076/77,CIV,Cote d'Ivoire,0.0,0.0
+2076/77,CMR,Cameroon,0.0,0.0
+2076/77,NRU,Nauru,0.0,0.0
+2076/77,JAM,Jamaica,0.0,0.0
+2076/77,COG,Congo,0.0,0.0
+2076/77,NIU,Niue,0.0,0.0
+2076/77,CYM,Cayman Islands,0.0,0.0
+2077/78,IND,India,971.6,63.098
+2077/78,CHN,China,233.92,15.191
+2077/78,ARG,Argentina,41.94,2.724
+2077/78,ARE,United Arab Emirates,37.14,2.412
+2077/78,USA,United States,19.5,1.266
+2077/78,UKR,Ukraine,17.18,1.115
+2077/78,IDN,Indonesia,17.13,1.112
+2077/78,AUS,Australia,16.43,1.067
+2077/78,KOR,"Korea, Republic of",16.42,1.067
+2077/78,CAN,Canada,14.35,0.932
+2077/78,ZAF,South Africa,11.19,0.727
+2077/78,BGD,Bangladesh,10.67,0.693
+2077/78,THA,Thailand,9.66,0.627
+2077/78,MYS,Malaysia,9.61,0.624
+2077/78,SAU,Saudi Arabia,8.58,0.557
+2077/78,VNM,Viet Nam,8.25,0.535
+2077/78,TUR,Turkey,7.27,0.472
+2077/78,PRY,Paraguay,6.93,0.45
+2077/78,JPN,Japan,6.09,0.395
+2077/78,DEU,Germany,5.64,0.366
+2077/78,SGP,Singapore,5.56,0.361
+2077/78,MMR,Myanmar,5.15,0.335
+2077/78,FRA,France,4.7,0.305
+2077/78,OMN,Oman,4.22,0.274
+2077/78,XNS,Not_Specified,4.11,0.267
+2077/78,HKG,Hong Kong,3.77,0.245
+2077/78,BEL,Belgium,3.48,0.226
+2077/78,TWN,"Taiwan, Province of China",3.41,0.222
+2077/78,BRA,Brazil,3.11,0.202
+2077/78,GBR,United Kingdom,2.45,0.159
+2077/78,NLD,Netherlands,2.41,0.157
+2077/78,RUS,Russian Federation,2.4,0.156
+2077/78,CHE,Switzerland,2.26,0.147
+2077/78,ITA,Italy,2.15,0.14
+2077/78,EGY,Egypt,1.68,0.109
+2077/78,ISR,Israel,1.54,0.1
+2077/78,NZL,New Zealand,1.36,0.089
+2077/78,BTN,Bhutan,1.2,0.078
+2077/78,JOR,Jordan,1.04,0.068
+2077/78,POL,Poland,0.93,0.061
+2077/78,ESP,Spain,0.85,0.055
+2077/78,IRL,Ireland,0.83,0.054
+2077/78,GTM,Guatemala,0.79,0.051
+2077/78,SWE,Sweden,0.75,0.049
+2077/78,BLR,Belarus,0.73,0.048
+2077/78,DNK,Denmark,0.65,0.042
+2077/78,FIN,Finland,0.62,0.04
+2077/78,MEX,Mexico,0.6,0.039
+2077/78,LKA,Sri Lanka,0.57,0.037
+2077/78,PAK,Pakistan,0.51,0.033
+2077/78,LTU,Lithuania,0.51,0.033
+2077/78,CZE,Czech Republic,0.5,0.032
+2077/78,AUT,Austria,0.49,0.032
+2077/78,PHL,Philippines,0.44,0.029
+2077/78,TZA,United Republic of Tanzania,0.42,0.028
+2077/78,BHR,Bahrain,0.34,0.022
+2077/78,QAT,Qatar,0.31,0.02
+2077/78,NOR,Norway,0.28,0.018
+2077/78,VEN,Venezuela,0.28,0.018
+2077/78,MOZ,Mozambique,0.24,0.016
+2077/78,ROU,Romania,0.2,0.013
+2077/78,KHM,Cambodia,0.17,0.011
+2077/78,KWT,Kuwait,0.17,0.011
+2077/78,NGA,Nigeria,0.16,0.01
+2077/78,PRK,"Korea, Democratic People's Rep. of",0.16,0.01
+2077/78,ETH,Ethiopia,0.12,0.008
+2077/78,HUN,Hungary,0.12,0.008
+2077/78,BOL,Bolivia,0.12,0.008
+2077/78,SVK,Slovakia,0.1,0.007
+2077/78,KEN,Kenya,0.09,0.006
+2077/78,BEN,Benin,0.08,0.005
+2077/78,CHL,Chile,0.08,0.005
+2077/78,GAB,Gabon,0.07,0.005
+2077/78,NAM,Namibia,0.07,0.005
+2077/78,BGR,Bulgaria,0.06,0.004
+2077/78,SVN,Slovenia,0.06,0.004
+2077/78,MAR,Morocco,0.06,0.004
+2077/78,UGA,Uganda,0.06,0.004
+2077/78,GRC,Greece,0.05,0.004
+2077/78,IRN,"Iran, Islamic Republic of",0.05,0.003
+2077/78,MWI,Malawi,0.04,0.003
+2077/78,SWZ,Swaziland,0.04,0.002
+2077/78,LBR,Liberia,0.04,0.003
+2077/78,MDG,Madagascar,0.04,0.003
+2077/78,LVA,Latvia,0.04,0.002
+2077/78,PRT,Portugal,0.04,0.003
+2077/78,PER,Peru,0.03,0.002
+2077/78,CRI,Costa Rica,0.03,0.002
+2077/78,URY,Uruguay,0.03,0.002
+2077/78,CYP,Cyprus,0.02,0.001
+2077/78,SRB,Serbia,0.02,0.002
+2077/78,MLT,Malta,0.02,0.001
+2077/78,DOM,Dominican Republic,0.02,0.002
+2077/78,PNG,Papua New Guinea,0.02,0.002
+2077/78,BRN,Brunei Darussalam,0.01,0.001
+2077/78,MNG,Mongolia,0.01,0.0
+2077/78,GRD,Grenada,0.01,0.0
+2077/78,AFG,Afghanistan,0.01,0.0
+2077/78,HRV,Croatia,0.01,0.001
+2077/78,ISL,Iceland,0.01,0.001
+2077/78,SUR,Suriname,0.01,0.0
+2077/78,COM,Comoros,0.01,0.0
+2077/78,MDA,Republic of Moldova,0.01,0.001
+2077/78,GEO,Georgia,0.01,0.0
+2077/78,PRI,Puerto Rico,0.01,0.001
+2077/78,LUX,Luxembourg,0.01,0.001
+2077/78,LBN,Lebanon,0.01,0.001
+2077/78,BMU,Bermuda,0.0,0.0
+2077/78,SDN,Sudan,0.0,0.0
+2077/78,SOM,Somalia,0.0,0.0
+2077/78,SLV,El Salvador,0.0,0.0
+2077/78,BDI,Burundi,0.0,0.0
+2077/78,BIH,Bosnia and Herzegovina,0.0,0.0
+2077/78,RWA,Rwanda,0.0,0.0
+2077/78,SLE,Sierra Leone,0.0,0.0
+2077/78,BLZ,Belize,0.0,0.0
+2077/78,UZB,Uzbekistan,0.0,0.0
+2077/78,GRL,Greenland,0.0,0.0
+2077/78,ZWE,Zimbabwe,0.0,0.0
+2077/78,ZMB,Zambia,0.0,0.0
+2077/78,YEM,Yemen,0.0,0.0
+2077/78,ALB,Albania,0.0,0.0
+2077/78,XKX,Kosovo,0.0,0.0
+2077/78,WLF,Wallis and Futuna Islands,0.0,0.0
+2077/78,AND,Andorra,0.0,0.0
+2077/78,VGB,British Virgin Islands,0.0,0.0
+2077/78,ARM,Armenia,0.0,0.0
+2077/78,VAT,Holy See (Vatican),0.0,0.0
+2077/78,SYC,Seychelles,0.0,0.0
+2077/78,ASM,American Samoa,0.0,0.0
+2077/78,ATG,Antigua and Barbuda,0.0,0.0
+2077/78,AZE,Azerbaijan,0.0,0.0
+2077/78,HND,Honduras,0.0,0.0
+2077/78,TUV,Tuvalu,0.0,0.0
+2077/78,TUN,Tunisia,0.0,0.0
+2077/78,TTO,Trinidad and Tobago,0.0,0.0
+2077/78,TON,Tonga,0.0,0.0
+2077/78,TKL,Tokelau,0.0,0.0
+2077/78,TCA,Turks and Caicos Islands,0.0,0.0
+2077/78,EST,Estonia,0.0,0.0
+2077/78,MHL,Marshall Islands,0.0,0.0
+2077/78,DJI,Djibouti,0.0,0.0
+2077/78,MDV,Maldives,0.0,0.0
+2077/78,MCO,Monaco,0.0,0.0
+2077/78,DMA,Dominica,0.0,0.0
+2077/78,LIE,Liechtenstein,0.0,0.0
+2077/78,LCA,Saint Lucia,0.0,0.0
+2077/78,LBY,Libyan Arab Jamahiriya,0.0,0.0
+2077/78,LAO,Lao People's Democratic Republic,0.0,0.0
+2077/78,ECU,Ecuador,0.0,0.0
+2077/78,PYF,French Polynesia,0.0,0.0
+2077/78,KIR,Kiribati,0.0,0.0
+2077/78,KAZ,Kazakstan,0.0,0.0
+2077/78,FJI,Fiji,0.0,0.0
+2077/78,JAM,Jamaica,0.0,0.0
+2077/78,GHA,Ghana,0.0,0.0
+2077/78,IRQ,Iraq,0.0,0.0
+2077/78,GIN,Guinea,0.0,0.0
+2077/78,IOT,British Indian Ocean Territory,0.0,0.0
+2077/78,HTI,Haiti,0.0,0.0
+2077/78,BRB,Barbados,0.0,0.0
+2077/78,MLI,Mali,0.0,0.0
+2077/78,BWA,Botswana,0.0,0.0
+2077/78,CAF,Central African Republic,0.0,0.0
+2077/78,CCK,Cocos (Keeling) Islands,0.0,0.0
+2077/78,PAN,Panama,0.0,0.0
+2077/78,CMR,Cameroon,0.0,0.0
+2077/78,COG,Congo,0.0,0.0
+2077/78,COL,Colombia,0.0,0.0
+2077/78,NRU,Nauru,0.0,0.0
+2077/78,CPV,Cape Verde,0.0,0.0
+2077/78,NIC,Nicaragua,0.0,0.0
+2077/78,MKD,The former Yugoslav Rep. Macedonia,0.0,0.0
+2077/78,MNE,Montenegro,0.0,0.0
+2077/78,MNP,Northern Mariana Islands,0.0,0.0
+2077/78,CXR,Christmas Island[Australia],0.0,0.0
+2077/78,MUS,Mauritius,0.0,0.0
+2077/78,CUB,Cuba,0.0,0.0
+2077/78,NCL,New Caledonia,0.0,0.0
+2077/78,NER,Niger,0.0,0.0
+2077/78,NIU,Niue,0.0,0.0
+2078/79,IND,India,1200.15,62.493
+2078/79,CHN,China,264.78,13.788
+2078/79,IDN,Indonesia,53.32,2.776
+2078/79,USA,United States,50.05,2.606
+2078/79,ARE,United Arab Emirates,47.91,2.495
+2078/79,ARG,Argentina,39.65,2.065
+2078/79,AUS,Australia,24.51,1.276
+2078/79,UKR,Ukraine,21.23,1.105
+2078/79,MYS,Malaysia,17.02,0.886
+2078/79,BRA,Brazil,12.53,0.652
+2078/79,THA,Thailand,11.96,0.623
+2078/79,CAN,Canada,11.75,0.612
+2078/79,BGD,Bangladesh,11.2,0.583
+2078/79,VNM,Viet Nam,9.62,0.501
+2078/79,KOR,"Korea, Republic of",9.49,0.494
+2078/79,TUR,Turkey,9.24,0.481
+2078/79,CHE,Switzerland,7.95,0.414
+2078/79,SAU,Saudi Arabia,7.81,0.407
+2078/79,JPN,Japan,7.69,0.4
+2078/79,SGP,Singapore,7.11,0.37
+2078/79,BEL,Belgium,6.95,0.362
+2078/79,DEU,Germany,6.36,0.331
+2078/79,FRA,France,6.16,0.321
+2078/79,RUS,Russian Federation,5.64,0.294
+2078/79,PRY,Paraguay,5.53,0.288
+2078/79,GBR,United Kingdom,5.33,0.278
+2078/79,ZAF,South Africa,5.26,0.274
+2078/79,NLD,Netherlands,5.15,0.268
+2078/79,TWN,"Taiwan, Province of China",4.12,0.215
+2078/79,ITA,Italy,3.71,0.193
+2078/79,JOR,Jordan,3.43,0.178
+2078/79,XNS,Not_Specified,3.38,0.176
+2078/79,QAT,Qatar,3.31,0.172
+2078/79,HKG,Hong Kong,3.3,0.172
+2078/79,EGY,Egypt,3.07,0.16
+2078/79,MMR,Myanmar,2.41,0.126
+2078/79,MOZ,Mozambique,1.69,0.088
+2078/79,NZL,New Zealand,1.64,0.085
+2078/79,POL,Poland,1.58,0.083
+2078/79,ISR,Israel,1.5,0.078
+2078/79,BTN,Bhutan,1.3,0.068
+2078/79,CZE,Czech Republic,1.19,0.062
+2078/79,ESP,Spain,1.0,0.052
+2078/79,SDN,Sudan,0.93,0.048
+2078/79,BHR,Bahrain,0.89,0.046
+2078/79,PHL,Philippines,0.81,0.042
+2078/79,AUT,Austria,0.76,0.039
+2078/79,IRL,Ireland,0.72,0.037
+2078/79,LTU,Lithuania,0.71,0.037
+2078/79,TZA,United Republic of Tanzania,0.65,0.034
+2078/79,PAK,Pakistan,0.6,0.031
+2078/79,DNK,Denmark,0.54,0.028
+2078/79,MEX,Mexico,0.51,0.027
+2078/79,SWE,Sweden,0.48,0.025
+2078/79,GTM,Guatemala,0.47,0.024
+2078/79,LKA,Sri Lanka,0.43,0.022
+2078/79,KWT,Kuwait,0.4,0.021
+2078/79,OMN,Oman,0.31,0.016
+2078/79,SVK,Slovakia,0.29,0.015
+2078/79,NOR,Norway,0.29,0.015
+2078/79,FIN,Finland,0.22,0.012
+2078/79,HUN,Hungary,0.19,0.01
+2078/79,VEN,Venezuela,0.17,0.009
+2078/79,MDA,Republic of Moldova,0.17,0.009
+2078/79,NGA,Nigeria,0.12,0.006
+2078/79,CHL,Chile,0.12,0.006
+2078/79,UGA,Uganda,0.1,0.005
+2078/79,BGR,Bulgaria,0.1,0.005
+2078/79,PRT,Portugal,0.09,0.004
+2078/79,KEN,Kenya,0.09,0.005
+2078/79,MWI,Malawi,0.09,0.005
+2078/79,ROU,Romania,0.08,0.004
+2078/79,GRC,Greece,0.08,0.004
+2078/79,GAB,Gabon,0.07,0.004
+2078/79,CRI,Costa Rica,0.07,0.004
+2078/79,SRB,Serbia,0.06,0.003
+2078/79,LBN,Lebanon,0.06,0.003
+2078/79,MNG,Mongolia,0.05,0.003
+2078/79,KHM,Cambodia,0.05,0.003
+2078/79,LBR,Liberia,0.04,0.002
+2078/79,SVN,Slovenia,0.04,0.002
+2078/79,LVA,Latvia,0.04,0.002
+2078/79,LUX,Luxembourg,0.04,0.002
+2078/79,PER,Peru,0.04,0.002
+2078/79,DOM,Dominican Republic,0.04,0.002
+2078/79,KAZ,Kazakstan,0.03,0.002
+2078/79,SWZ,Swaziland,0.03,0.002
+2078/79,NAM,Namibia,0.03,0.001
+2078/79,GEO,Georgia,0.03,0.001
+2078/79,MDG,Madagascar,0.03,0.001
+2078/79,ETH,Ethiopia,0.03,0.002
+2078/79,URY,Uruguay,0.02,0.001
+2078/79,AND,Andorra,0.02,0.001
+2078/79,CYP,Cyprus,0.02,0.001
+2078/79,PRI,Puerto Rico,0.02,0.001
+2078/79,BLR,Belarus,0.02,0.001
+2078/79,BLZ,Belize,0.02,0.001
+2078/79,UZB,Uzbekistan,0.02,0.001
+2078/79,COM,Comoros,0.01,0.0
+2078/79,MUS,Mauritius,0.01,0.0
+2078/79,NER,Niger,0.01,0.0
+2078/79,BIH,Bosnia and Herzegovina,0.01,0.0
+2078/79,AFG,Afghanistan,0.01,0.0
+2078/79,TUN,Tunisia,0.01,0.0
+2078/79,MLI,Mali,0.01,0.001
+2078/79,IRN,"Iran, Islamic Republic of",0.01,0.0
+2078/79,EST,Estonia,0.01,0.0
+2078/79,LIE,Liechtenstein,0.01,0.0
+2078/79,LAO,Lao People's Democratic Republic,0.01,0.0
+2078/79,SUR,Suriname,0.0,0.0
+2078/79,SMR,San Marino,0.0,0.0
+2078/79,SLB,Solomon Islands,0.0,0.0
+2078/79,SLE,Sierra Leone,0.0,0.0
+2078/79,SOM,Somalia,0.0,0.0
+2078/79,SLV,El Salvador,0.0,0.0
+2078/79,SHN,Saint Helena,0.0,0.0
+2078/79,BMU,Bermuda,0.0,0.0
+2078/79,SEN,Senegal,0.0,0.0
+2078/79,GNB,Guinea-Bissau,0.0,0.0
+2078/79,VAT,Holy See (Vatican),0.0,0.0
+2078/79,GLP,Guadeloupe,0.0,0.0
+2078/79,ZMB,Zambia,0.0,0.0
+2078/79,ALB,Albania,0.0,0.0
+2078/79,YEM,Yemen,0.0,0.0
+2078/79,XKX,Kosovo,0.0,0.0
+2078/79,VUT,Vanuatu,0.0,0.0
+2078/79,ATG,Antigua and Barbuda,0.0,0.0
+2078/79,VIR,United States Virgin Islands,0.0,0.0
+2078/79,VCT,Saint Vincent and the Grenadines,0.0,0.0
+2078/79,TCA,Turks and Caicos Islands,0.0,0.0
+2078/79,AZE,Azerbaijan,0.0,0.0
+2078/79,UMI,Johnston Island,0.0,0.0
+2078/79,BDI,Burundi,0.0,0.0
+2078/79,BHS,Bahamas,0.0,0.0
+2078/79,TON,Tonga,0.0,0.0
+2078/79,TLS,East Timor,0.0,0.0
+2078/79,TKM,Turkmenistan,0.0,0.0
+2078/79,TKL,Tokelau,0.0,0.0
+2078/79,TGO,Togo,0.0,0.0
+2078/79,ISL,Iceland,0.0,0.0
+2078/79,MKD,The former Yugoslav Rep. Macedonia,0.0,0.0
+2078/79,MHL,Marshall Islands,0.0,0.0
+2078/79,MDV,Maldives,0.0,0.0
+2078/79,MCO,Monaco,0.0,0.0
+2078/79,MAR,Morocco,0.0,0.0
+2078/79,DMA,Dominica,0.0,0.0
+2078/79,DZA,Algeria,0.0,0.0
+2078/79,ECU,Ecuador,0.0,0.0
+2078/79,ERI,Eritrea,0.0,0.0
+2078/79,JAM,Jamaica,0.0,0.0
+2078/79,BRB,Barbados,0.0,0.0
+2078/79,IRQ,Iraq,0.0,0.0
+2078/79,FJI,Fiji,0.0,0.0
+2078/79,IOT,British Indian Ocean Territory,0.0,0.0
+2078/79,HTI,Haiti,0.0,0.0
+2078/79,HRV,Croatia,0.0,0.0
+2078/79,HND,Honduras,0.0,0.0
+2078/79,GHA,Ghana,0.0,0.0
+2078/79,GUM,Guam,0.0,0.0
+2078/79,GIN,Guinea,0.0,0.0
+2078/79,BOL,Bolivia,0.0,0.0
+2078/79,CYM,Cayman Islands,0.0,0.0
+2078/79,RWA,Rwanda,0.0,0.0
+2078/79,BRN,Brunei Darussalam,0.0,0.0
+2078/79,CAF,Central African Republic,0.0,0.0
+2078/79,CCK,Cocos (Keeling) Islands,0.0,0.0
+2078/79,PNG,Papua New Guinea,0.0,0.0
+2078/79,CMR,Cameroon,0.0,0.0
+2078/79,PAN,Panama,0.0,0.0
+2078/79,COG,Congo,0.0,0.0
+2078/79,COK,Cook Islands,0.0,0.0
+2078/79,COL,Colombia,0.0,0.0
+2078/79,CPV,Cape Verde,0.0,0.0
+2078/79,NIC,Nicaragua,0.0,0.0
+2078/79,NCL,New Caledonia,0.0,0.0
+2078/79,MSR,Montserrat,0.0,0.0
+2078/79,MRT,Mauritania,0.0,0.0
+2078/79,CXR,Christmas Island[Australia],0.0,0.0
+2078/79,MNP,Northern Mariana Islands,0.0,0.0
+2078/79,MNE,Montenegro,0.0,0.0
+2078/79,MLT,Malta,0.0,0.0
+2078/79,NRU,Nauru,0.0,0.0
+2079/80,IND,India,1027.85,63.773
+2079/80,CHN,China,222.72,13.818
+2079/80,IDN,Indonesia,41.83,2.595
+2079/80,ARE,United Arab Emirates,32.21,1.998
+2079/80,ARG,Argentina,24.86,1.543
+2079/80,MYS,Malaysia,22.41,1.39
+2079/80,USA,United States,19.42,1.205
+2079/80,AUS,Australia,18.6,1.154
+2079/80,UKR,Ukraine,18.43,1.144
+2079/80,QAT,Qatar,13.31,0.826
+2079/80,THA,Thailand,11.29,0.7
+2079/80,OMN,Oman,10.7,0.664
+2079/80,BEL,Belgium,10.36,0.643
+2079/80,SAU,Saudi Arabia,10.05,0.623
+2079/80,FRA,France,8.12,0.504
+2079/80,VNM,Viet Nam,7.38,0.458
+2079/80,SGP,Singapore,7.04,0.437
+2079/80,KOR,"Korea, Republic of",7.04,0.437
+2079/80,DEU,Germany,6.76,0.419
+2079/80,GBR,United Kingdom,6.49,0.403
+2079/80,JOR,Jordan,6.47,0.401
+2079/80,BGD,Bangladesh,6.05,0.375
+2079/80,JPN,Japan,5.45,0.338
+2079/80,BRA,Brazil,5.13,0.318
+2079/80,PRY,Paraguay,4.66,0.289
+2079/80,TUR,Turkey,4.43,0.275
+2079/80,CAN,Canada,4.07,0.253
+2079/80,TWN,"Taiwan, Province of China",3.51,0.218
+2079/80,ITA,Italy,3.21,0.199
+2079/80,HKG,Hong Kong,2.95,0.183
+2079/80,NLD,Netherlands,2.94,0.183
+2079/80,XNS,Not_Specified,2.79,0.173
+2079/80,ZAF,South Africa,2.49,0.154
+2079/80,CHE,Switzerland,2.23,0.138
+2079/80,AUT,Austria,2.2,0.136
+2079/80,POL,Poland,1.95,0.121
+2079/80,ROU,Romania,1.73,0.108
+2079/80,SWE,Sweden,1.7,0.106
+2079/80,BTN,Bhutan,1.58,0.098
+2079/80,NZL,New Zealand,1.56,0.097
+2079/80,TGO,Togo,1.46,0.09
+2079/80,ESP,Spain,1.42,0.088
+2079/80,ISR,Israel,1.42,0.088
+2079/80,GTM,Guatemala,1.36,0.084
+2079/80,NGA,Nigeria,0.98,0.061
+2079/80,MMR,Myanmar,0.94,0.059
+2079/80,TZA,United Republic of Tanzania,0.82,0.051
+2079/80,IRL,Ireland,0.77,0.048
+2079/80,CZE,Czech Republic,0.72,0.045
+2079/80,MEX,Mexico,0.7,0.043
+2079/80,LTU,Lithuania,0.69,0.043
+2079/80,BHR,Bahrain,0.61,0.038
+2079/80,KWT,Kuwait,0.6,0.037
+2079/80,PHL,Philippines,0.52,0.032
+2079/80,PAK,Pakistan,0.43,0.026
+2079/80,DNK,Denmark,0.41,0.025
+2079/80,LKA,Sri Lanka,0.39,0.024
+2079/80,FIN,Finland,0.3,0.019
+2079/80,ETH,Ethiopia,0.29,0.018
+2079/80,RUS,Russian Federation,0.24,0.015
+2079/80,MOZ,Mozambique,0.24,0.015
+2079/80,SWZ,Swaziland,0.18,0.011
+2079/80,EGY,Egypt,0.15,0.009
+2079/80,MDA,Republic of Moldova,0.14,0.009
+2079/80,BFA,Burkina Faso,0.14,0.009
+2079/80,HUN,Hungary,0.14,0.009
+2079/80,GRC,Greece,0.12,0.008
+2079/80,CHL,Chile,0.11,0.007
+2079/80,NOR,Norway,0.11,0.007
+2079/80,UGA,Uganda,0.1,0.006
+2079/80,MNG,Mongolia,0.1,0.006
+2079/80,SVN,Slovenia,0.1,0.006
+2079/80,BGR,Bulgaria,0.1,0.006
+2079/80,KHM,Cambodia,0.07,0.005
+2079/80,NAM,Namibia,0.07,0.004
+2079/80,MDG,Madagascar,0.06,0.003
+2079/80,CRI,Costa Rica,0.06,0.004
+2079/80,LUX,Luxembourg,0.06,0.004
+2079/80,GAB,Gabon,0.05,0.003
+2079/80,VEN,Venezuela,0.05,0.003
+2079/80,DOM,Dominican Republic,0.05,0.003
+2079/80,SVK,Slovakia,0.04,0.002
+2079/80,SRB,Serbia,0.04,0.003
+2079/80,PER,Peru,0.04,0.002
+2079/80,CYP,Cyprus,0.03,0.002
+2079/80,PRT,Portugal,0.03,0.002
+2079/80,BLZ,Belize,0.03,0.002
+2079/80,TLS,East Timor,0.03,0.002
+2079/80,MWI,Malawi,0.02,0.001
+2079/80,LVA,Latvia,0.02,0.001
+2079/80,LBN,Lebanon,0.02,0.001
+2079/80,EST,Estonia,0.01,0.0
+2079/80,NIC,Nicaragua,0.01,0.001
+2079/80,BEN,Benin,0.01,0.001
+2079/80,SDN,Sudan,0.01,0.001
+2079/80,PRI,Puerto Rico,0.01,0.001
+2079/80,BLR,Belarus,0.01,0.001
+2079/80,COM,Comoros,0.01,0.0
+2079/80,LIE,Liechtenstein,0.01,0.001
+2079/80,IRN,"Iran, Islamic Republic of",0.01,0.001
+2079/80,IRQ,Iraq,0.01,0.0
+2079/80,HRV,Croatia,0.01,0.0
+2079/80,KAZ,Kazakstan,0.01,0.0
+2079/80,KEN,Kenya,0.01,0.001
+2079/80,LAO,Lao People's Democratic Republic,0.01,0.0
+2079/80,SLB,Solomon Islands,0.0,0.0
+2079/80,AND,Andorra,0.0,0.0
+2079/80,UZB,Uzbekistan,0.0,0.0
+2079/80,SLE,Sierra Leone,0.0,0.0
+2079/80,ZWE,Zimbabwe,0.0,0.0
+2079/80,SMR,San Marino,0.0,0.0
+2079/80,SLV,El Salvador,0.0,0.0
+2079/80,VCT,Saint Vincent and the Grenadines,0.0,0.0
+2079/80,YEM,Yemen,0.0,0.0
+2079/80,ALB,Albania,0.0,0.0
+2079/80,ZMB,Zambia,0.0,0.0
+2079/80,AFG,Afghanistan,0.0,0.0
+2079/80,SEN,Senegal,0.0,0.0
+2079/80,VUT,Vanuatu,0.0,0.0
+2079/80,AIA,Anguilla,0.0,0.0
+2079/80,BHS,Bahamas,0.0,0.0
+2079/80,RWA,Rwanda,0.0,0.0
+2079/80,SYR,Syrian Arab Republic,0.0,0.0
+2079/80,TKL,Tokelau,0.0,0.0
+2079/80,TON,Tonga,0.0,0.0
+2079/80,TJK,Tajikistan,0.0,0.0
+2079/80,AZE,Azerbaijan,0.0,0.0
+2079/80,TTO,Trinidad and Tobago,0.0,0.0
+2079/80,TUN,Tunisia,0.0,0.0
+2079/80,ATG,Antigua and Barbuda,0.0,0.0
+2079/80,TCA,Turks and Caicos Islands,0.0,0.0
+2079/80,SOM,Somalia,0.0,0.0
+2079/80,SYC,Seychelles,0.0,0.0
+2079/80,TUV,Tuvalu,0.0,0.0
+2079/80,ATA,Antarctica,0.0,0.0
+2079/80,ASM,American Samoa,0.0,0.0
+2079/80,ARM,Armenia,0.0,0.0
+2079/80,SUR,Suriname,0.0,0.0
+2079/80,STP,Sao Tome and Principe,0.0,0.0
+2079/80,URY,Uruguay,0.0,0.0
+2079/80,DZA,Algeria,0.0,0.0
+2079/80,LCA,Saint Lucia,0.0,0.0
+2079/80,LBY,Libyan Arab Jamahiriya,0.0,0.0
+2079/80,CPV,Cape Verde,0.0,0.0
+2079/80,KIR,Kiribati,0.0,0.0
+2079/80,KGZ,Kyrgyzstan,0.0,0.0
+2079/80,CUB,Cuba,0.0,0.0
+2079/80,CXR,Christmas Island[Australia],0.0,0.0
+2079/80,JAM,Jamaica,0.0,0.0
+2079/80,CYM,Cayman Islands,0.0,0.0
+2079/80,ISL,Iceland,0.0,0.0
+2079/80,IOT,British Indian Ocean Territory,0.0,0.0
+2079/80,BMU,Bermuda,0.0,0.0
+2079/80,ECU,Ecuador,0.0,0.0
+2079/80,HND,Honduras,0.0,0.0
+2079/80,GUY,Guyana,0.0,0.0
+2079/80,GUM,Guam,0.0,0.0
+2079/80,ERI,Eritrea,0.0,0.0
+2079/80,GRL,Greenland,0.0,0.0
+2079/80,GRD,Grenada,0.0,0.0
+2079/80,GIN,Guinea,0.0,0.0
+2079/80,GHA,Ghana,0.0,0.0
+2079/80,GEO,Georgia,0.0,0.0
+2079/80,BIH,Bosnia and Herzegovina,0.0,0.0
+2079/80,CIV,Cote d'Ivoire,0.0,0.0
+2079/80,COL,Colombia,0.0,0.0
+2079/80,PNG,Papua New Guinea,0.0,0.0
+2079/80,BOL,Bolivia,0.0,0.0
+2079/80,PAN,Panama,0.0,0.0
+2079/80,BRB,Barbados,0.0,0.0
+2079/80,BRN,Brunei Darussalam,0.0,0.0
+2079/80,CAF,Central African Republic,0.0,0.0
+2079/80,NRU,Nauru,0.0,0.0
+2079/80,CCK,Cocos (Keeling) Islands,0.0,0.0
+2079/80,NER,Niger,0.0,0.0
+2079/80,MUS,Mauritius,0.0,0.0
+2079/80,MSR,Montserrat,0.0,0.0
+2079/80,MNE,Montenegro,0.0,0.0
+2079/80,CMR,Cameroon,0.0,0.0
+2079/80,MLT,Malta,0.0,0.0
+2079/80,MLI,Mali,0.0,0.0
+2079/80,MKD,The former Yugoslav Rep. Macedonia,0.0,0.0
+2079/80,MHL,Marshall Islands,0.0,0.0
+2079/80,COG,Congo,0.0,0.0
+2079/80,MDV,Maldives,0.0,0.0
+2079/80,MCO,Monaco,0.0,0.0
+2079/80,MAR,Morocco,0.0,0.0
+2080/81,IND,India,996.68,62.567
+2080/81,CHN,China,298.77,18.756
+2080/81,ARE,United Arab Emirates,29.09,1.826
+2080/81,USA,United States,19.48,1.223
+2080/81,UKR,Ukraine,18.89,1.186
+2080/81,MYS,Malaysia,17.92,1.125
+2080/81,AUS,Australia,15.4,0.966
+2080/81,FRA,France,13.78,0.865
+2080/81,ARG,Argentina,12.38,0.777
+2080/81,SAU,Saudi Arabia,11.49,0.721
+2080/81,IDN,Indonesia,10.66,0.669
+2080/81,CAN,Canada,8.94,0.561
+2080/81,KOR,"Korea, Republic of",8.72,0.547
+2080/81,THA,Thailand,8.66,0.543
+2080/81,DEU,Germany,7.91,0.497
+2080/81,GBR,United Kingdom,7.09,0.445
+2080/81,SGP,Singapore,6.97,0.437
+2080/81,JPN,Japan,6.39,0.401
+2080/81,TWN,"Taiwan, Province of China",5.96,0.374
+2080/81,OMN,Oman,5.41,0.34
+2080/81,VNM,Viet Nam,5.29,0.332
+2080/81,BEL,Belgium,5.14,0.323
+2080/81,XNS,Not_Specified,4.93,0.31
+2080/81,TUR,Turkey,4.26,0.268
+2080/81,BGD,Bangladesh,4.23,0.265
+2080/81,QAT,Qatar,4.16,0.261
+2080/81,BRA,Brazil,3.94,0.247
+2080/81,BRN,Brunei Darussalam,3.47,0.218
+2080/81,NLD,Netherlands,3.3,0.207
+2080/81,HKG,Hong Kong,2.95,0.185
+2080/81,ITA,Italy,2.66,0.167
+2080/81,ZAF,South Africa,2.64,0.166
+2080/81,RUS,Russian Federation,2.63,0.165
+2080/81,MAR,Morocco,2.5,0.157
+2080/81,NZL,New Zealand,2.15,0.135
+2080/81,MMR,Myanmar,1.93,0.121
+2080/81,POL,Poland,1.93,0.121
+2080/81,ISR,Israel,1.9,0.119
+2080/81,TKM,Turkmenistan,1.81,0.114
+2080/81,CHE,Switzerland,1.72,0.108
+2080/81,BTN,Bhutan,1.48,0.093
+2080/81,GTM,Guatemala,1.42,0.089
+2080/81,NGA,Nigeria,1.33,0.083
+2080/81,ESP,Spain,1.05,0.066
+2080/81,SWE,Sweden,1.03,0.065
+2080/81,TZA,United Republic of Tanzania,1.01,0.064
+2080/81,IRL,Ireland,0.78,0.049
+2080/81,BHR,Bahrain,0.76,0.048
+2080/81,IRQ,Iraq,0.75,0.047
+2080/81,AUT,Austria,0.71,0.045
+2080/81,PHL,Philippines,0.65,0.041
+2080/81,MEX,Mexico,0.61,0.038
+2080/81,PRY,Paraguay,0.57,0.036
+2080/81,PAK,Pakistan,0.56,0.035
+2080/81,CZE,Czech Republic,0.48,0.03
+2080/81,TGO,Togo,0.43,0.027
+2080/81,BGR,Bulgaria,0.43,0.027
+2080/81,MDA,Republic of Moldova,0.4,0.025
+2080/81,DNK,Denmark,0.35,0.022
+2080/81,ETH,Ethiopia,0.34,0.021
+2080/81,LKA,Sri Lanka,0.3,0.019
+2080/81,KEN,Kenya,0.24,0.015
+2080/81,MOZ,Mozambique,0.21,0.013
+2080/81,MNG,Mongolia,0.19,0.012
+2080/81,KWT,Kuwait,0.19,0.012
+2080/81,CHL,Chile,0.16,0.01
+2080/81,HUN,Hungary,0.16,0.01
+2080/81,BFA,Burkina Faso,0.15,0.01
+2080/81,EGY,Egypt,0.15,0.009
+2080/81,ROU,Romania,0.15,0.009
+2080/81,BEN,Benin,0.14,0.009
+2080/81,MDG,Madagascar,0.12,0.007
+2080/81,SWZ,Swaziland,0.1,0.006
+2080/81,UGA,Uganda,0.09,0.006
+2080/81,PRT,Portugal,0.08,0.005
+2080/81,CRI,Costa Rica,0.08,0.005
+2080/81,SVN,Slovenia,0.08,0.005
+2080/81,GRC,Greece,0.08,0.005
+2080/81,FIN,Finland,0.08,0.005
+2080/81,KHM,Cambodia,0.07,0.004
+2080/81,PRI,Puerto Rico,0.06,0.004
+2080/81,LUX,Luxembourg,0.06,0.003
+2080/81,VEN,Venezuela,0.06,0.004
+2080/81,GAB,Gabon,0.06,0.004
+2080/81,LTU,Lithuania,0.05,0.003
+2080/81,NOR,Norway,0.05,0.003
+2080/81,DOM,Dominican Republic,0.05,0.003
+2080/81,JOR,Jordan,0.05,0.003
+2080/81,SVK,Slovakia,0.04,0.002
+2080/81,GHA,Ghana,0.04,0.003
+2080/81,PER,Peru,0.04,0.002
+2080/81,BLR,Belarus,0.03,0.002
+2080/81,IRN,"Iran, Islamic Republic of",0.03,0.002
+2080/81,AFG,Afghanistan,0.03,0.002
+2080/81,SRB,Serbia,0.03,0.002
+2080/81,EST,Estonia,0.02,0.001
+2080/81,BLZ,Belize,0.02,0.002
+2080/81,LVA,Latvia,0.02,0.002
+2080/81,CYP,Cyprus,0.01,0.001
+2080/81,NIC,Nicaragua,0.01,0.0
+2080/81,MWI,Malawi,0.01,0.001
+2080/81,MUS,Mauritius,0.01,0.0
+2080/81,LAO,Lao People's Democratic Republic,0.01,0.001
+2080/81,HRV,Croatia,0.01,0.0
+2080/81,COG,Congo,0.01,0.001
+2080/81,MCO,Monaco,0.01,0.001
+2080/81,UZB,Uzbekistan,0.01,0.001
+2080/81,LIE,Liechtenstein,0.01,0.0
+2080/81,KAZ,Kazakstan,0.01,0.001
+2080/81,BDI,Burundi,0.0,0.0
+2080/81,SMR,San Marino,0.0,0.0
+2080/81,SLV,El Salvador,0.0,0.0
+2080/81,SUR,Suriname,0.0,0.0
+2080/81,STP,Sao Tome and Principe,0.0,0.0
+2080/81,DZA,Algeria,0.0,0.0
+2080/81,SLE,Sierra Leone,0.0,0.0
+2080/81,SYC,Seychelles,0.0,0.0
+2080/81,ARM,Armenia,0.0,0.0
+2080/81,ZMB,Zambia,0.0,0.0
+2080/81,ABW,Aruba,0.0,0.0
+2080/81,YEM,Yemen,0.0,0.0
+2080/81,WLF,Wallis and Futuna Islands,0.0,0.0
+2080/81,VUT,Vanuatu,0.0,0.0
+2080/81,ALB,Albania,0.0,0.0
+2080/81,VIR,United States Virgin Islands,0.0,0.0
+2080/81,VAT,Holy See (Vatican),0.0,0.0
+2080/81,AND,Andorra,0.0,0.0
+2080/81,URY,Uruguay,0.0,0.0
+2080/81,UMI,Johnston Island,0.0,0.0
+2080/81,SYR,Syrian Arab Republic,0.0,0.0
+2080/81,ASM,American Samoa,0.0,0.0
+2080/81,ATA,Antarctica,0.0,0.0
+2080/81,ATF,French Southern Territories,0.0,0.0
+2080/81,TUN,Tunisia,0.0,0.0
+2080/81,TTO,Trinidad and Tobago,0.0,0.0
+2080/81,TON,Tonga,0.0,0.0
+2080/81,TLS,East Timor,0.0,0.0
+2080/81,TKL,Tokelau,0.0,0.0
+2080/81,TJK,Tajikistan,0.0,0.0
+2080/81,AZE,Azerbaijan,0.0,0.0
+2080/81,TCA,Turks and Caicos Islands,0.0,0.0
+2080/81,COL,Colombia,0.0,0.0
+2080/81,MHL,Marshall Islands,0.0,0.0
+2080/81,MDV,Maldives,0.0,0.0
+2080/81,CCK,Cocos (Keeling) Islands,0.0,0.0
+2080/81,LBR,Liberia,0.0,0.0
+2080/81,LBN,Lebanon,0.0,0.0
+2080/81,CIV,Cote d'Ivoire,0.0,0.0
+2080/81,CMR,Cameroon,0.0,0.0
+2080/81,COD,Zaire,0.0,0.0
+2080/81,ISL,Iceland,0.0,0.0
+2080/81,IOT,British Indian Ocean Territory,0.0,0.0
+2080/81,SEN,Senegal,0.0,0.0
+2080/81,HND,Honduras,0.0,0.0
+2080/81,CUB,Cuba,0.0,0.0
+2080/81,GIN,Guinea,0.0,0.0
+2080/81,GEO,Georgia,0.0,0.0
+2080/81,DJI,Djibouti,0.0,0.0
+2080/81,FJI,Fiji,0.0,0.0
+2080/81,ERI,Eritrea,0.0,0.0
+2080/81,ECU,Ecuador,0.0,0.0
+2080/81,SHN,Saint Helena,0.0,0.0
+2080/81,MLI,Mali,0.0,0.0
+2080/81,SDN,Sudan,0.0,0.0
+2080/81,RWA,Rwanda,0.0,0.0
+2080/81,BHS,Bahamas,0.0,0.0
+2080/81,BIH,Bosnia and Herzegovina,0.0,0.0
+2080/81,PNG,Papua New Guinea,0.0,0.0
+2080/81,PCN,Pitcairn,0.0,0.0
+2080/81,PAN,Panama,0.0,0.0
+2080/81,NRU,Nauru,0.0,0.0
+2080/81,BOL,Bolivia,0.0,0.0
+2080/81,NER,Niger,0.0,0.0
+2080/81,NCL,New Caledonia,0.0,0.0
+2080/81,NAM,Namibia,0.0,0.0
+2080/81,BVT,Bouvet Island,0.0,0.0
+2080/81,MSR,Montserrat,0.0,0.0
+2080/81,MRT,Mauritania,0.0,0.0
+2080/81,CAF,Central African Republic,0.0,0.0
+2080/81,MLT,Malta,0.0,0.0
+2080/81,MKD,The former Yugoslav Rep. Macedonia,0.0,0.0
+2080/81,BRB,Barbados,0.0,0.0
+2081/82,IND,India,1071.2,59.375
+2081/82,CHN,China,341.1,18.907
+2081/82,ARG,Argentina,99.3,5.504
+2081/82,USA,United States,25.97,1.439
+2081/82,ARE,United Arab Emirates,25.34,1.404
+2081/82,UKR,Ukraine,24.91,1.381
+2081/82,AUS,Australia,19.85,1.1
+2081/82,IDN,Indonesia,15.27,0.846
+2081/82,THA,Thailand,14.81,0.821
+2081/82,MYS,Malaysia,14.08,0.78
+2081/82,BRA,Brazil,11.84,0.656
+2081/82,FRA,France,10.87,0.603
+2081/82,QAT,Qatar,9.14,0.507
+2081/82,CAN,Canada,9.07,0.503
+2081/82,SAU,Saudi Arabia,8.38,0.464
+2081/82,VNM,Viet Nam,6.88,0.381
+2081/82,KOR,"Korea, Republic of",6.84,0.379
+2081/82,DEU,Germany,6.69,0.371
+2081/82,JPN,Japan,6.59,0.365
+2081/82,GBR,United Kingdom,6.41,0.356
+2081/82,SGP,Singapore,6.19,0.343
+2081/82,TUR,Turkey,5.66,0.314
+2081/82,BGD,Bangladesh,5.18,0.287
+2081/82,XNS,Not_Specified,4.25,0.235
+2081/82,ITA,Italy,3.37,0.187
+2081/82,OMN,Oman,2.82,0.156
+2081/82,MMR,Myanmar,2.73,0.151
+2081/82,TKM,Turkmenistan,2.64,0.146
+2081/82,BHR,Bahrain,2.49,0.138
+2081/82,TWN,"Taiwan, Province of China",2.44,0.135
+2081/82,HKG,Hong Kong,2.22,0.123
+2081/82,NLD,Netherlands,1.97,0.109
+2081/82,ESP,Spain,1.96,0.109
+2081/82,IRQ,Iraq,1.94,0.107
+2081/82,BRN,Brunei Darussalam,1.83,0.101
+2081/82,BTN,Bhutan,1.52,0.084
+2081/82,NZL,New Zealand,1.48,0.082
+2081/82,CHE,Switzerland,1.47,0.082
+2081/82,POL,Poland,1.33,0.074
+2081/82,ISR,Israel,1.23,0.068
+2081/82,IRL,Ireland,1.05,0.058
+2081/82,PRY,Paraguay,0.99,0.055
+2081/82,ZAF,South Africa,0.96,0.053
+2081/82,BEL,Belgium,0.95,0.053
+2081/82,TZA,United Republic of Tanzania,0.81,0.045
+2081/82,ZWE,Zimbabwe,0.67,0.037
+2081/82,MEX,Mexico,0.63,0.035
+2081/82,SWE,Sweden,0.61,0.034
+2081/82,PHL,Philippines,0.56,0.031
+2081/82,FIN,Finland,0.54,0.03
+2081/82,CZE,Czech Republic,0.53,0.029
+2081/82,BEN,Benin,0.43,0.024
+2081/82,PAK,Pakistan,0.41,0.023
+2081/82,GTM,Guatemala,0.4,0.022
+2081/82,DNK,Denmark,0.36,0.02
+2081/82,LKA,Sri Lanka,0.36,0.02
+2081/82,AUT,Austria,0.32,0.018
+2081/82,SEN,Senegal,0.31,0.017
+2081/82,EGY,Egypt,0.25,0.014
+2081/82,KWT,Kuwait,0.21,0.012
+2081/82,TGO,Togo,0.21,0.012
+2081/82,HUN,Hungary,0.19,0.011
+2081/82,NOR,Norway,0.17,0.009
+2081/82,MNG,Mongolia,0.15,0.008
+2081/82,ETH,Ethiopia,0.14,0.008
+2081/82,BGR,Bulgaria,0.13,0.007
+2081/82,VAT,Holy See (Vatican),0.12,0.007
+2081/82,RUS,Russian Federation,0.11,0.006
+2081/82,LTU,Lithuania,0.11,0.006
+2081/82,CRI,Costa Rica,0.11,0.006
+2081/82,PRT,Portugal,0.1,0.006
+2081/82,KEN,Kenya,0.1,0.005
+2081/82,SVN,Slovenia,0.1,0.006
+2081/82,EST,Estonia,0.1,0.006
+2081/82,KHM,Cambodia,0.09,0.005
+2081/82,CHL,Chile,0.09,0.005
+2081/82,UGA,Uganda,0.09,0.005
+2081/82,ROU,Romania,0.09,0.005
+2081/82,GRC,Greece,0.09,0.005
+2081/82,GAB,Gabon,0.08,0.005
+2081/82,AFG,Afghanistan,0.08,0.005
+2081/82,PRI,Puerto Rico,0.07,0.004
+2081/82,MDG,Madagascar,0.07,0.004
+2081/82,MDA,Republic of Moldova,0.07,0.004
+2081/82,COG,Congo,0.07,0.004
+2081/82,IRN,"Iran, Islamic Republic of",0.07,0.004
+2081/82,NGA,Nigeria,0.06,0.003
+2081/82,DOM,Dominican Republic,0.06,0.003
+2081/82,PER,Peru,0.05,0.003
+2081/82,MCO,Monaco,0.05,0.003
+2081/82,SVK,Slovakia,0.04,0.002
+2081/82,JOR,Jordan,0.04,0.002
+2081/82,BLR,Belarus,0.03,0.002
+2081/82,LVA,Latvia,0.03,0.002
+2081/82,LUX,Luxembourg,0.03,0.002
+2081/82,SRB,Serbia,0.03,0.002
+2081/82,CYP,Cyprus,0.02,0.001
+2081/82,NAM,Namibia,0.02,0.001
+2081/82,UZB,Uzbekistan,0.02,0.001
+2081/82,MOZ,Mozambique,0.02,0.001
+2081/82,SWZ,Swaziland,0.01,0.0
+2081/82,MUS,Mauritius,0.01,0.0
+2081/82,VEN,Venezuela,0.01,0.0
+2081/82,HRV,Croatia,0.01,0.0
+2081/82,KAZ,Kazakstan,0.01,0.001
+2081/82,KGZ,Kyrgyzstan,0.01,0.001
+2081/82,LAO,Lao People's Democratic Republic,0.01,0.0
+2081/82,MDV,Maldives,0.01,0.001
+2081/82,GEO,Georgia,0.01,0.001
+2081/82,LIE,Liechtenstein,0.01,0.0
+2081/82,CAF,Central African Republic,0.0,0.0
+2081/82,BLZ,Belize,0.0,0.0
+2081/82,BMU,Bermuda,0.0,0.0
+2081/82,BOL,Bolivia,0.0,0.0
+2081/82,TUN,Tunisia,0.0,0.0
+2081/82,TTO,Trinidad and Tobago,0.0,0.0
+2081/82,URY,Uruguay,0.0,0.0
+2081/82,TKL,Tokelau,0.0,0.0
+2081/82,TJK,Tajikistan,0.0,0.0
+2081/82,CCK,Cocos (Keeling) Islands,0.0,0.0
+2081/82,CIV,Cote d'Ivoire,0.0,0.0
+2081/82,TCA,Turks and Caicos Islands,0.0,0.0
+2081/82,SYC,Seychelles,0.0,0.0
+2081/82,CMR,Cameroon,0.0,0.0
+2081/82,COL,Colombia,0.0,0.0
+2081/82,BIH,Bosnia and Herzegovina,0.0,0.0
+2081/82,BHS,Bahamas,0.0,0.0
+2081/82,MLT,Malta,0.0,0.0
+2081/82,AZE,Azerbaijan,0.0,0.0
+2081/82,ATG,Antigua and Barbuda,0.0,0.0
+2081/82,ATF,French Southern Territories,0.0,0.0
+2081/82,VCT,Saint Vincent and the Grenadines,0.0,0.0
+2081/82,ATA,Antarctica,0.0,0.0
+2081/82,ASM,American Samoa,0.0,0.0
+2081/82,VUT,Vanuatu,0.0,0.0
+2081/82,XKX,Kosovo,0.0,0.0
+2081/82,ARM,Armenia,0.0,0.0
+2081/82,AND,Andorra,0.0,0.0
+2081/82,ZMB,Zambia,0.0,0.0
+2081/82,ALB,Albania,0.0,0.0
+2081/82,MRT,Mauritania,0.0,0.0
+2081/82,CXR,Christmas Island[Australia],0.0,0.0
+2081/82,MWI,Malawi,0.0,0.0
+2081/82,MLI,Mali,0.0,0.0
+2081/82,MKD,The former Yugoslav Rep. Macedonia,0.0,0.0
+2081/82,NCL,New Caledonia,0.0,0.0
+2081/82,NER,Niger,0.0,0.0
+2081/82,MHL,Marshall Islands,0.0,0.0
+2081/82,NIC,Nicaragua,0.0,0.0
+2081/82,MAR,Morocco,0.0,0.0
+2081/82,NRU,Nauru,0.0,0.0
+2081/82,LBN,Lebanon,0.0,0.0
+2081/82,PAN,Panama,0.0,0.0
+2081/82,PNG,Papua New Guinea,0.0,0.0
+2081/82,JAM,Jamaica,0.0,0.0
+2081/82,ISL,Iceland,0.0,0.0
+2081/82,GUM,Guam,0.0,0.0
+2081/82,IOT,British Indian Ocean Territory,0.0,0.0
+2081/82,CUB,Cuba,0.0,0.0
+2081/82,SUR,Suriname,0.0,0.0
+2081/82,DMA,Dominica,0.0,0.0
+2081/82,SOM,Somalia,0.0,0.0
+2081/82,SMR,San Marino,0.0,0.0
+2081/82,SLV,El Salvador,0.0,0.0
+2081/82,SLE,Sierra Leone,0.0,0.0
+2081/82,ECU,Ecuador,0.0,0.0
+2081/82,SDN,Sudan,0.0,0.0
+2081/82,GHA,Ghana,0.0,0.0
+2081/82,RWA,Rwanda,0.0,0.0
+2081/82,GIN,Guinea,0.0,0.0
+2081/82,GRD,Grenada,0.0,0.0
+2082/83,IND,India,1210.6,57.747
+2082/83,CHN,China,425.25,20.285
+2082/83,ARG,Argentina,116.39,5.552
+2082/83,ARE,United Arab Emirates,52.17,2.488
+2082/83,USA,United States,32.72,1.561
+2082/83,IDN,Indonesia,22.19,1.058
+2082/83,AUS,Australia,20.39,0.973
+2082/83,THA,Thailand,18.37,0.876
+2082/83,BRA,Brazil,17.76,0.847
+2082/83,MYS,Malaysia,15.51,0.74
+2082/83,HKG,Hong Kong,9.53,0.455
+2082/83,JPN,Japan,9.35,0.446
+2082/83,SAU,Saudi Arabia,9.27,0.442
+2082/83,BGD,Bangladesh,9.15,0.436
+2082/83,UKR,Ukraine,8.98,0.428
+2082/83,VNM,Viet Nam,8.23,0.393
+2082/83,FRA,France,8.04,0.384
+2082/83,CAN,Canada,8.02,0.383
+2082/83,SGP,Singapore,6.72,0.321
+2082/83,DEU,Germany,6.51,0.31
+2082/83,KOR,"Korea, Republic of",6.35,0.303
+2082/83,ITA,Italy,5.68,0.271
+2082/83,GBR,United Kingdom,4.85,0.231
+2082/83,XNS,Not_Specified,4.81,0.23
+2082/83,BRN,Brunei Darussalam,4.69,0.224
+2082/83,ISR,Israel,4.68,0.223
+2082/83,RUS,Russian Federation,4.29,0.205
+2082/83,QAT,Qatar,3.89,0.186
+2082/83,POL,Poland,2.58,0.123
+2082/83,NLD,Netherlands,2.34,0.112
+2082/83,TUR,Turkey,2.16,0.103
+2082/83,MMR,Myanmar,2.03,0.097
+2082/83,TWN,"Taiwan, Province of China",1.99,0.095
+2082/83,PRY,Paraguay,1.91,0.091
+2082/83,NZL,New Zealand,1.77,0.084
+2082/83,ESP,Spain,1.66,0.079
+2082/83,BEL,Belgium,1.57,0.075
+2082/83,KEN,Kenya,1.54,0.073
+2082/83,BTN,Bhutan,1.52,0.072
+2082/83,CHE,Switzerland,1.31,0.063
+2082/83,MDA,Republic of Moldova,1.29,0.062
+2082/83,AFG,Afghanistan,1.14,0.054
+2082/83,ZAF,South Africa,1.11,0.053
+2082/83,NGA,Nigeria,1.04,0.05
+2082/83,IRL,Ireland,1.02,0.049
+2082/83,PHL,Philippines,0.98,0.047
+2082/83,GRC,Greece,0.91,0.043
+2082/83,SDN,Sudan,0.79,0.038
+2082/83,TZA,United Republic of Tanzania,0.78,0.037
+2082/83,MEX,Mexico,0.74,0.035
+2082/83,AUT,Austria,0.63,0.03
+2082/83,SWE,Sweden,0.62,0.029
+2082/83,CHL,Chile,0.6,0.028
+2082/83,OMN,Oman,0.58,0.028
+2082/83,ETH,Ethiopia,0.55,0.026
+2082/83,CZE,Czech Republic,0.54,0.026
+2082/83,URY,Uruguay,0.46,0.022
+2082/83,CMR,Cameroon,0.41,0.02
+2082/83,BGR,Bulgaria,0.38,0.018
+2082/83,BHR,Bahrain,0.37,0.018
+2082/83,LKA,Sri Lanka,0.35,0.017
+2082/83,HUN,Hungary,0.33,0.016
+2082/83,EGY,Egypt,0.33,0.016
+2082/83,GTM,Guatemala,0.32,0.015
+2082/83,FIN,Finland,0.31,0.015
+2082/83,PAK,Pakistan,0.3,0.014
+2082/83,PRT,Portugal,0.27,0.013
+2082/83,DNK,Denmark,0.22,0.01
+2082/83,KWT,Kuwait,0.17,0.008
+2082/83,RWA,Rwanda,0.14,0.007
+2082/83,NOR,Norway,0.13,0.006
+2082/83,SVN,Slovenia,0.12,0.006
+2082/83,KHM,Cambodia,0.12,0.006
+2082/83,DOM,Dominican Republic,0.11,0.005
+2082/83,LAO,Lao People's Democratic Republic,0.11,0.005
+2082/83,MNG,Mongolia,0.1,0.005
+2082/83,CRI,Costa Rica,0.09,0.004
+2082/83,LTU,Lithuania,0.09,0.004
+2082/83,MOZ,Mozambique,0.08,0.004
+2082/83,PER,Peru,0.08,0.004
+2082/83,MDG,Madagascar,0.08,0.004
+2082/83,CIV,Cote d'Ivoire,0.05,0.003
+2082/83,EST,Estonia,0.05,0.002
+2082/83,UGA,Uganda,0.05,0.002
+2082/83,GAB,Gabon,0.05,0.003
+2082/83,ROU,Romania,0.05,0.002
+2082/83,MCO,Monaco,0.05,0.003
+2082/83,SVK,Slovakia,0.04,0.002
+2082/83,ZWE,Zimbabwe,0.04,0.002
+2082/83,JOR,Jordan,0.04,0.002
+2082/83,BLR,Belarus,0.04,0.002
+2082/83,LUX,Luxembourg,0.03,0.001
+2082/83,LVA,Latvia,0.03,0.002
+2082/83,PRI,Puerto Rico,0.03,0.001
+2082/83,MLT,Malta,0.02,0.001
+2082/83,UZB,Uzbekistan,0.02,0.001
+2082/83,BEN,Benin,0.02,0.001
+2082/83,GIN,Guinea,0.02,0.001
+2082/83,SWZ,Swaziland,0.02,0.001
+2082/83,LBN,Lebanon,0.02,0.001
+2082/83,LIE,Liechtenstein,0.02,0.001
+2082/83,MAR,Morocco,0.02,0.001
+2082/83,SRB,Serbia,0.01,0.001
+2082/83,TUN,Tunisia,0.01,0.0
+2082/83,HRV,Croatia,0.01,0.0
+2082/83,IRN,"Iran, Islamic Republic of",0.01,0.0
+2082/83,CYP,Cyprus,0.01,0.0
+2082/83,VEN,Venezuela,0.01,0.0
+2082/83,BIH,Bosnia and Herzegovina,0.01,0.001
+2082/83,MUS,Mauritius,0.01,0.0
+2082/83,XKX,Kosovo,0.0,0.0
+2082/83,BFA,Burkina Faso,0.0,0.0
+2082/83,SUR,Suriname,0.0,0.0
+2082/83,ZMB,Zambia,0.0,0.0
+2082/83,CYM,Cayman Islands,0.0,0.0
+2082/83,CPV,Cape Verde,0.0,0.0
+2082/83,SYC,Seychelles,0.0,0.0
+2082/83,TCA,Turks and Caicos Islands,0.0,0.0
+2082/83,TGO,Togo,0.0,0.0
+2082/83,AND,Andorra,0.0,0.0
+2082/83,TKL,Tokelau,0.0,0.0
+2082/83,YEM,Yemen,0.0,0.0
+2082/83,TKM,Turkmenistan,0.0,0.0
+2082/83,TLS,East Timor,0.0,0.0
+2082/83,VAT,Holy See (Vatican),0.0,0.0
+2082/83,TTO,Trinidad and Tobago,0.0,0.0
+2082/83,WLF,Wallis and Futuna Islands,0.0,0.0
+2082/83,COL,Colombia,0.0,0.0
+2082/83,COG,Congo,0.0,0.0
+2082/83,CCK,Cocos (Keeling) Islands,0.0,0.0
+2082/83,VUT,Vanuatu,0.0,0.0
+2082/83,CAF,Central African Republic,0.0,0.0
+2082/83,ALB,Albania,0.0,0.0
+2082/83,BMU,Bermuda,0.0,0.0
+2082/83,AIA,Anguilla,0.0,0.0
+2082/83,VCT,Saint Vincent and the Grenadines,0.0,0.0
+2082/83,ASM,American Samoa,0.0,0.0
+2082/83,IRQ,Iraq,0.0,0.0
+2082/83,NRU,Nauru,0.0,0.0
+2082/83,ISL,Iceland,0.0,0.0
+2082/83,JAM,Jamaica,0.0,0.0
+2082/83,NIC,Nicaragua,0.0,0.0
+2082/83,NER,Niger,0.0,0.0
+2082/83,NCL,New Caledonia,0.0,0.0
+2082/83,NAM,Namibia,0.0,0.0
+2082/83,ATG,Antigua and Barbuda,0.0,0.0
+2082/83,MWI,Malawi,0.0,0.0
+2082/83,ATA,Antarctica,0.0,0.0
+2082/83,KAZ,Kazakstan,0.0,0.0
+2082/83,KGZ,Kyrgyzstan,0.0,0.0
+2082/83,MLI,Mali,0.0,0.0
+2082/83,MKD,The former Yugoslav Rep. Macedonia,0.0,0.0
+2082/83,MDV,Maldives,0.0,0.0
+2082/83,LBR,Liberia,0.0,0.0
+2082/83,GEO,Georgia,0.0,0.0
+2082/83,SMR,San Marino,0.0,0.0
+2082/83,SLV,El Salvador,0.0,0.0
+2082/83,SLE,Sierra Leone,0.0,0.0
+2082/83,DMA,Dominica,0.0,0.0
+2082/83,SEN,Senegal,0.0,0.0
+2082/83,ECU,Ecuador,0.0,0.0
+2082/83,ARM,Armenia,0.0,0.0
+2082/83,BDI,Burundi,0.0,0.0
+2082/83,SOM,Somalia,0.0,0.0
+2082/83,GHA,Ghana,0.0,0.0
+2082/83,GUM,Guam,0.0,0.0
+2082/83,AZE,Azerbaijan,0.0,0.0
+2082/83,HND,Honduras,0.0,0.0
+2082/83,PNG,Papua New Guinea,0.0,0.0
+2082/83,HTI,Haiti,0.0,0.0
+2082/83,PAN,Panama,0.0,0.0

@@ -1,0 +1,22 @@
+[
+  {
+    "action": "Give priority to the largest product groups that rely on one country",
+    "evidence": "560 of 1156 groups get 80% or more from one country. They are 48.1% of import value. Largest: Diesel (2710, 99% from IND); Liquidified Petrolium Gas (LPG) (2711, 100% from IND); Ferrous products obtained by direct reduct on of iron ore,in (7203, 100% from IND); Others Paddy (1006, 99% from IND); Unassembled Motorcycles with piston engine of capacity excee (8711, 96% from IND).",
+    "check_first": "Dependence may be sensible if that supplier is close and cheap. Compare the cost."
+  },
+  {
+    "action": "Agree backup contracts with countries that already supply the product",
+    "evidence": "In 'India stops supplying', 3019 products have another supplier but still fall short. Largest gaps: Iron and steel (Rs 112.8 bn), Machinery (Rs 69.1 bn), Vehicles (Rs 46.5 bn). This assumes other countries can sell 25% more.",
+    "check_first": "Ask importers whether those suppliers can really send more, and by which route."
+  },
+  {
+    "action": "Consider reserve stock, substitutes, or finding a second supplier",
+    "evidence": "736 products had no other supplier country that year (Rs 416.1 bn). Largest: Mineral fuels and oils (Rs 340.9 bn), Vehicles (Rs 24.8 bn), Cereals (Rs 17.9 bn).",
+    "check_first": "Some goods, such as fresh food or electricity, cannot be stored."
+  },
+  {
+    "action": "Use the 2072/73 experience to choose a realistic spare capacity",
+    "evidence": "Imports from India fell in 469 of 1139 groups that year. Other countries' increases matched 19% of the lost value.",
+    "check_first": "The 2015 earthquake, prices and demand also changed that year, so this is not proof of cause."
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "train_target_years": [
+    "2073/74",
+    "2074/75",
+    "2075/76",
+    "2077/78",
+    "2078/79",
+    "2079/80",
+    "2080/81"
+  ],
+  "check_year": "2081/82",
+  "test_year": "2082/83",
+  "test_groups": 923,
+  "test_falls": 82,
+  "pr_auc_of_guessing": 0.08884073672806067,
+  "pr_auc_of_simple_rule": 0.0974034595678076,
+  "models": {
+    "Logistic regression": {
+      "check_pr_auc": 0.36931593354591535,
+      "threshold": 0.6821955702915583,
+      "precision": 0.2777777777777778,
+      "recall": 0.36585365853658536,
+      "f1": 0.3157894736842105,
+      "pr_auc": 0.2854983800429309
+    },
+    "Gradient boosting": {
+      "check_pr_auc": 0.3791382483925821,
+      "threshold": 0.6372273655888261,
+      "precision": 0.163727959697733,
+      "recall": 0.7926829268292683,
+      "f1": 0.27139874739039666,
+      "pr_auc": 0.2637132456309297
+    }
+  },
+  "best_model": "Gradient boosting"
+}
