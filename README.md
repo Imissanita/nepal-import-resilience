@@ -1,5 +1,7 @@
 # Nepal import resilience
 
+Live page: https://nepal-import-resilience-site.vercel.app
+
 Nepal buys most of its goods from a few countries. This project looks at how dependent it is, and what could happen if
 one of them stopped selling.
 
